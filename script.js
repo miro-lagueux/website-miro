@@ -32,8 +32,8 @@ const EN = {
   "aria.ca": "Flag of Canada",
 
   /* ---------- Accueil (index.html) ---------- */
-  "home.meta.title": "Miro Lagueux — Learning Technology, LMS & Linguistics",
-  "home.meta.desc": "Complete learning paths, interactive SCORM training and quizzes, FR-EN writing, translation and localization, LMS management and content integration, microlearning videos, tutorials and technical guides, AI-assisted content creation with a human touch.",
+  "home.meta.title": "Miro Lagueux — E-learning Content and Online Training Design",
+  "home.meta.desc": "Turnkey online training design for professional orders, organizations and businesses: learning paths, interactive SCORM modules and quizzes, FR-EN writing and translation, integration into your LMS and results measurement.",
   "home.eyebrow": "Online training content · LMS · Linguistics",
   "home.title": "Human-centred training that <em>changes behaviour</em>.",
   "home.lead": "Today, anyone can create content in a few clicks. What matters is quality and the human touch, even when using AI and the latest technologies. We design turnkey online training content that lastingly changes how people work, and we measure the results.",
@@ -46,11 +46,14 @@ const EN = {
   "t1a": "Learning technology",
   "t1c": "Behaviour change",
   "s2.t": "Interactive SCORM training & quizzes",
+  "t2a": "Interactive modules",
   "s2.d": "We build interactive modules and quizzes, delivered as SCORM and ready to deploy in your LMS.",
   "s3.t": "Writing, translation & localization",
   "s3.d": "We write, edit and adapt your training content, scripts and guides in French and English.",
-  "s4.t": "LMS management & content integration",
-  "s4.d": "We configure and administer your platform and integrate your content so it stays reliable and up to date.",
+  "s4.t": "Content integration in your LMS",
+  "s4.d": "We upload and test your modules in your LMS, then update them as needed so your content stays reliable and current.",
+  "t4b": "Testing",
+  "t4c": "Updates",
   "s5.t": "AI-assisted content, with a human touch",
   "s5.d": "We use AI and the latest technologies to produce faster, then add the human expertise and judgment that guarantee quality and accuracy.",
   "t5a": "Generative AI",
@@ -66,8 +69,9 @@ const EN = {
   "t7a": "Data analysis",
   "t7b": "Reports",
   "s8.t": "Training",
-  "s8.d": "We have extensive training experience. We train your staff online on your processes, your tools or your LMS.",
+  "s8.d": "Drawing on our training experience, we train your staff online on your processes and ways of working.",
   "t8a": "Online training",
+  "t8b": "Processes",
   "approach.title": "Creating content is one thing. <em>Driving behaviour adoption and measuring it</em> is another.",
   "approach.sub": "This is our approach in a full engagement to create a learning path. We also offer other services, à la carte (see the Offer tab).",
   "a1.t": "Before",
@@ -83,8 +87,8 @@ const EN = {
   "work.title": "Experience you can measure.",
   "w1.t": "years of experience",
   "w1.d": "in training and learning technology.",
-  "w2.t": "LMS implementation and behaviour change projects",
-  "w2.d": "small, medium and large-scale projects completed over the last 10 years.",
+  "w2.t": "LMS and training projects",
+  "w2.d": "from small to large scale, delivered over the course of our career.",
   "k1": "Professional orders",
   "k2": "Small and medium-sized businesses",
   "k3": "Public services",
@@ -95,7 +99,8 @@ const EN = {
   "e4": "Vocational training",
   "e5": "Corporate services",
   "about.title": "Linguists by training, learning technologists by trade.",
-  "about.p": "We have designed training content focused on lasting behaviour adoption for large corporations. We have also completed more than 100 LMS implementation projects. Today, we offer a turnkey product: design, writing, integration and measurement of results.",
+  "about.role": "Founder · learning technologist and linguist",
+  "about.p": "Over the course of our career, we have designed training content focused on lasting behaviour adoption for large corporations, and taken part in more than 100 large-scale LMS implementations. Today, we put that experience to work for your training content: design, writing, integration and measurement of results.",
   "about.l1": "Education",
   "about.v1": "Linguistics and professional writing, translation, learning technology",
   "about.l2": "Languages",
@@ -116,7 +121,7 @@ const EN = {
 
   /* ---------- Offre (offre.html) ---------- */
   "offre.meta.title": "Service offer — Miro Lagueux",
-  "offre.meta.desc": "On-demand services and complete e-learning projects: LMS integration, translation, job aids, learning design, interactive modules with macro and micro design, behaviour change learning paths.",
+  "offre.meta.desc": "On-demand services and complete e-learning projects for professional orders and organizations: content integration in your LMS, translation, job aids, learning design, interactive modules and behaviour change learning paths.",
   "of.eyebrow": "Service offer",
   "of.title": "From on-demand help <em>to complete projects</em>.",
   "of.lead": "A job aid to produce, a module to integrate into your LMS or a complete learning path: we adapt to the size of your need. Every engagement starts with a free written quote.",
@@ -131,17 +136,28 @@ const EN = {
   "of.a4": "Translation and localization FR ↔ EN (Mexican Spanish on request)",
   "of.a5": "Writing and language editing",
   "of.a6": "Update of an existing module",
-  "of.a7": "Learning technology and LMS consulting",
+  "of.a7": "Learning technology consulting",
   "of.a8": "Learning design and technology",
-  "of.a9": "Online staff training (training or LMS)",
+  "of.a9": "Online staff training",
   "of.rate.n": "$75",
   "of.rate.u": "per hour",
+  "of.ord.eyebrow": "Professional orders",
+  "of.ord.title": "Continuing education <em>for your members</em>.",
+  "of.ord.sub": "Do you offer mandatory continuing education? We turn your trainers’ expertise into clear, assessed online activities that are easy to update.",
+  "of.ord1.t": "Built for your requirements",
+  "of.ord1.d": "Objectives, duration and assessment designed around your criteria for recognizing continuing education hours.",
+  "of.ord2.t": "Learning assessment",
+  "of.ord2.d": "Knowledge check quizzes and completion tracking, ready to feed the certificate issued by your platform.",
+  "of.ord3.t": "With your experts",
+  "of.ord3.d": "Your trainers bring the knowledge. We turn it into engaging online training, without burdening them with the technical side.",
+  "of.ord4.t": "Always up to date",
+  "of.ord4.d": "Regulations or practice changed? We update your activities quickly, from the source files.",
   "of.plans.eyebrow": "Complete projects",
   "of.plans.title": "Going further: three packages.",
   "of.plans.sub": "Every project is unique. The price is set in a free written quote, based on complexity and volume.",
   "of.est": "Custom quote",
   "of.delay": "Indicative timeline",
-  "of.badge": "Most requested",
+  "of.badge": "Recommended",
   "of.p1.tag": "Conversion",
   "of.p1.t": "Convert existing training into interactive content",
   "of.p1.d": "Your existing content (PowerPoint, PDF, Word) turned into an interactive online module.",
@@ -211,15 +227,15 @@ const EN = {
   "of.c1.t": "Payment",
   "of.c1.d": "No payment upfront. Completed work is invoiced monthly. For larger projects, payment milestones are agreed in the quote. Prices in Canadian dollars.",
   "of.c2.t": "Timelines",
-  "of.c2.d": "Timelines are indicative. In practice, work is generally delivered as quickly as possible.",
+  "of.c2.d": "Timelines are indicative and confirmed in the quote. Once the project is under way, we deliver as quickly as possible.",
   "of.c3.t": "Revisions",
   "of.c3.d": "The rounds included in the package are covered. Additional revisions are billed at the hourly rate.",
   "of.c4.t": "What you provide",
   "of.c4.d": "The source content, a subject matter expert available for approvals and test access to your LMS.",
   "of.c5.t": "Deliverables and ownership",
-  "of.c5.d": "All deliverables are handed over to you and belong to you once paid. A copy is also kept on our server, which makes future updates easier.",
+  "of.c5.d": "All deliverables are handed over to you and belong to you once paid. A copy is securely archived, which makes future updates easier.",
   "of.c6.t": "Hosting and security",
-  "of.c6.d": "All project data is hosted and maintained in Canada, in the Microsoft Azure cloud, according to the highest security standards.",
+  "of.c6.d": "Project files are stored in a secure Microsoft cloud. Training content contains no personally identifiable information. Questions about data security? Write to us.",
   "of.cta.title": "A project, big or small? <br><em>Let’s talk.</em>",
   "of.cta.lead": "Tell us about your need: we’ll reply with a written quote within 2 business days.",
 
@@ -398,6 +414,11 @@ document.getElementById("next").addEventListener("click", () => goStep(1));
 /* =========================================================
    5. Accueil : sections plein écran, sans défilement
    ========================================================= */
+/* Indice visuel (fondu en bas) quand une section a encore du contenu plus bas */
+function updateMore(p) {
+  if (p) p.classList.toggle("has-more", p.scrollTop + p.clientHeight < p.scrollHeight - 8);
+}
+
 if (isHome) {
   const panels = [...document.querySelectorAll(".panel")];
   const ids    = panels.map(p => p.dataset.panel);
@@ -410,7 +431,7 @@ if (isHome) {
       p.classList.toggle("is-active", active);
       p.setAttribute("aria-hidden", String(!active));
       p.inert = !active;
-      if (active) p.scrollTop = 0;
+      if (active) { p.scrollTop = 0; updateMore(p); }
     });
     markStep(currentStep);
     closeMenu();
@@ -420,20 +441,26 @@ if (isHome) {
   show(location.hash.slice(1) || "home");
 
   const busy = () => legal.open || app.classList.contains("menu-open");
-  const panelScrolls = () => {
-    const p = panels[ids.indexOf(currentStep)];
-    return p.scrollHeight > p.clientHeight + 2;
+  const activePanel = () => panels[ids.indexOf(currentStep)];
+  /* Une section qui déborde défile d'abord ; rendue au bout, on passe à la suivante */
+  const atEdge = dir => {
+    const p = activePanel();
+    if (p.scrollHeight <= p.clientHeight + 2) return true;
+    return dir > 0 ? p.scrollTop + p.clientHeight >= p.scrollHeight - 2 : p.scrollTop <= 2;
   };
   document.addEventListener("keydown", e => {
     if (busy()) return;
-    if (["ArrowRight", "PageDown"].includes(e.key) || (e.key === "ArrowDown" && !panelScrolls())) { e.preventDefault(); goStep(1); }
-    if (["ArrowLeft", "PageUp"].includes(e.key)   || (e.key === "ArrowUp"   && !panelScrolls())) { e.preventDefault(); goStep(-1); }
+    if (["ArrowRight", "PageDown"].includes(e.key) || (e.key === "ArrowDown" && atEdge(1)))  { e.preventDefault(); goStep(1); }
+    if (["ArrowLeft", "PageUp"].includes(e.key)   || (e.key === "ArrowUp"   && atEdge(-1))) { e.preventDefault(); goStep(-1); }
   });
-  let wheelLock = false;
+  let wheelLock = false, lastScroll = 0;
+  panels.forEach(p => p.addEventListener("scroll", () => { lastScroll = Date.now(); updateMore(p); }, { passive: true }));
+  window.addEventListener("resize", () => updateMore(activePanel()));
   window.addEventListener("wheel", e => {
-    if (busy() || wheelLock || panelScrolls() || Math.abs(e.deltaY) < 25) return;
+    const dir = e.deltaY > 0 ? 1 : -1;
+    if (busy() || wheelLock || Math.abs(e.deltaY) < 25 || !atEdge(dir) || Date.now() - lastScroll < 450) return;
     wheelLock = true;
-    goStep(e.deltaY > 0 ? 1 : -1);
+    goStep(dir);
     setTimeout(() => (wheelLock = false), 900);
   }, { passive: true });
   let tx = 0, ty = 0;

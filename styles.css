@@ -1,5 +1,5 @@
 /* =========================================================
-   Miro Lagueux — Site (v21)
+   Miro Lagueux — Site (v22)
    Structure commune à toutes les pages :
      .app = cadre plein écran (en-tête · contenu · pied de page)
      Accueil  : main.stage  → sections plein écran, sans défilement
@@ -172,9 +172,14 @@ h3 { font-weight: 600; letter-spacing: -.01em; }
 .panel.is-active .grid > *:nth-child(8) { transition-delay: .38s; }
 .contact-title { max-width: 15ch; }
 
+/* Indice de défilement : fondu en bas quand la section continue plus bas */
+.panel.has-more { -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 56px), transparent); mask-image: linear-gradient(to bottom, #000 calc(100% - 56px), transparent); }
+
 /* Services : 8 tuiles (2 rangées de 4) */
 .svc { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .svc .card { display: flex; flex-direction: column; }
+.svc .card h3 { margin-top: clamp(6px, 1.2vh, 12px); }
+.svc .tags { padding-top: 10px; }
 
 .stats strong { display: block; font-size: clamp(2.6rem, min(5.5vw, 9vh), 4.8rem); line-height: 1; letter-spacing: -.05em; color: var(--accent); }
 .stats h3 { margin-top: 10px; font-size: clamp(1rem, 1.4vw, 1.25rem); }
@@ -195,6 +200,10 @@ h3 { font-weight: 600; letter-spacing: -.01em; }
 .step h3 { font-size: clamp(1.2rem, 2vw, 1.8rem); letter-spacing: -.03em; margin: clamp(8px, 2vh, 18px) 0 6px; }
 .step p { color: var(--muted); font-size: .92rem; }
 
+.person { display: flex; align-items: center; gap: 14px; margin-bottom: clamp(14px, 2.6vh, 24px); }
+.person img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 3px var(--bg), 0 0 0 4px var(--accent); }
+.person strong { display: block; font-size: 1.05rem; letter-spacing: -.01em; }
+.person span { display: block; font-size: .85rem; color: var(--muted); }
 .about { display: grid; grid-template-columns: 1.25fr 1fr; gap: clamp(24px, 5vw, 80px); align-items: center; }
 .facts > div { padding: clamp(12px, 2.2vh, 20px) 0; border-top: 1px solid var(--line); }
 .facts > div:last-child { border-bottom: 1px solid var(--line); }
@@ -229,6 +238,12 @@ h3 { font-weight: 600; letter-spacing: -.01em; }
 .alc-price { background: var(--accent); color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 24px clamp(22px, 3vw, 40px); }
 .alc-price strong { font-size: clamp(2.4rem, 4vw, 3.4rem); letter-spacing: -.04em; line-height: 1; }
 .alc-price span { margin-top: 6px; font-size: .8rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; opacity: .92; }
+
+/* ----- Offre : ordres professionnels ----- */
+.orders { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.orders > div { border: 1px solid var(--line); border-top: 2px solid var(--accent); border-radius: var(--radius); background: var(--card); padding: 22px 24px; }
+.orders h3 { font-size: 1.05rem; margin: 10px 0 6px; line-height: 1.25; }
+.orders p { color: var(--muted); font-size: .92rem; }
 
 /* ----- Offre : forfaits ----- */
 .plans { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; align-items: stretch; }
@@ -329,7 +344,7 @@ h3 { font-weight: 600; letter-spacing: -.01em; }
 @media (max-width: 1100px) {
   .svc { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .alc-tile { grid-template-columns: minmax(0, 1fr); }
-  .terms { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .terms, .orders { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 980px) {
   .plans { grid-template-columns: minmax(0, 1fr); max-width: 560px; }
@@ -399,7 +414,8 @@ h3 { font-weight: 600; letter-spacing: -.01em; }
   .facts dd { font-size: .9rem; }
 
   .plan, .info { padding: 22px; }
-  .steps6, .terms, .demos { grid-template-columns: minmax(0, 1fr); }
+  .steps6, .terms, .demos, .orders { grid-template-columns: minmax(0, 1fr); }
+  .person img { width: 52px; height: 52px; }
   .alc-card { grid-template-columns: minmax(0, 1fr); }
   .alc-list { padding: 16px 18px; }
   .alc-price { padding: 16px; }
@@ -484,7 +500,10 @@ h3 { font-weight: 600; letter-spacing: -.01em; }
   .steps6 h3 { font-size: 10pt; margin: 2px 0; }
   .steps6 p, .terms p { font-size: 8.4pt; line-height: 1.4; }
   .terms { grid-template-columns: repeat(3, 1fr); gap: 8px; break-inside: avoid; }
-  .terms > div { padding: 8px 12px; }
+  .terms > div, .orders > div { padding: 8px 12px; }
+  .orders { grid-template-columns: repeat(4, 1fr); gap: 8px; break-inside: avoid; }
+  .orders h3 { font-size: 9.5pt; margin: 2px 0; }
+  .orders p { font-size: 8.4pt; line-height: 1.4; }
   .terms h3 { font-size: 9.5pt; margin-bottom: 2px; }
   .cta { padding: 12px 0 0; break-inside: avoid; }
   .cta h2 { font-size: 15pt; }
