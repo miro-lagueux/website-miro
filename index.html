@@ -2,188 +2,139 @@
 <html lang="fr">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Miro Lagueux — Conception de formation en ligne et contenu e-learning</title>
   <meta name="description" content="Conception de formations en ligne clés en main pour ordres professionnels, organisations et entreprises : parcours de formation, modules et quiz interactifs SCORM, rédaction et traduction FR-EN, intégration dans votre LMS et mesure des résultats.">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="theme-color" content="#003DA5">
+  <link rel="canonical" href="https://mirolagueux.com/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Miro Lagueux — Conception de formation en ligne et contenu e-learning">
-  <meta property="og:description" content="Des formations qui changent les comportements.">
-  <meta property="og:image" content="https://mirolagueux.com/og-image.png">
+  <meta property="og:description" content="Des formations humaines, qui changent les comportements.">
+  <meta property="og:image" content="https://mirolagueux.com/og-image.png?v=23">
   <meta property="og:url" content="https://mirolagueux.com/">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="miro.jpg">
-  <link rel="stylesheet" href="styles.css?v=22">
-  <script src="script.js?v=22" defer></script>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/mona-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=23">
+  <script src="script.js?v=23" defer></script>
 </head>
-<body class="page-home" data-page="home">
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <defs>
-    <symbol id="fleur" viewBox="0 0 20 20">
-      <path fill="#fff" d="M10 1c2.2 3 2.6 6.2 0 9.6C7.4 7.2 7.8 4 10 1zM9.2 10.4C6.3 11.6 3 10.2 3 7.2c0-2.1 2.2-2.9 3.3-1.4-1 .1-1.6 1-1.1 2 .8 1.5 2.6 1.6 4 1zM10.8 10.4c2.9 1.2 6.2-.2 6.2-3.2 0-2.1-2.2-2.9-3.3-1.4 1 .1 1.6 1 1.1 2-.8 1.5-2.6 1.6-4 1zM5.8 10.6h8.4v1.7H5.8zM8.6 12.6h2.8l.9 4.4-2.3-1.6-2.3 1.6z"/>
-    </symbol>
-  </defs>
-</svg>
-<div class="app">
-  <!-- ============ EN-TÊTE (identique sur toutes les pages) ============ -->
-  <header class="top">
-    <a class="brand" href="#home">
-      <img src="miro.jpg" alt="Miro Lagueux" width="36" height="36">
-      <span>Miro Lagueux<b>.</b></span>
-    </a>
-    <nav class="nav" id="nav">
-      <a href="#home" data-step="home" aria-current="page"><i>01</i><span data-i18n="nav.home">Accueil</span></a>
-      <a href="#services" data-step="services"><i>02</i><span data-i18n="nav.services">Services</span></a>
-      <a href="#approach" data-step="approach"><i>03</i><span data-i18n="nav.approach">Approche</span></a>
-      <a href="#work" data-step="work"><i>04</i><span data-i18n="nav.work">Réalisations</span></a>
-      <a href="#about" data-step="about"><i>05</i><span data-i18n="nav.about">À propos</span></a>
-      <a href="offre.html" data-step="offre" data-keep-lang><i>06</i><span data-i18n="nav.offer">Offre</span></a>
-      <a href="demos.html" data-step="demos" data-keep-lang><i>07</i><span data-i18n="nav.demos">Démos</span></a>
-      <a href="#contact" data-step="contact"><i>08</i><span data-i18n="nav.contact">Contact</span></a>
-    </nav>
-    <div class="tools">
-      <div class="lang" role="group" aria-label="Langue" data-i18n-aria="aria.lang">
-        <button type="button" data-lang="fr" aria-pressed="true">FR</button>
-        <button type="button" data-lang="en" aria-pressed="false">EN</button>
-      </div>
-      <button class="menu-btn" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu" data-i18n-aria="aria.menu">
-        <span></span><span></span>
-      </button>
+<body data-page="home">
+<a class="saut" href="#contenu" data-i18n="skip">Aller au contenu</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="fleur" viewBox="0 0 20 20"><path fill="#fff" d="M10 1c2.2 3 2.6 6.2 0 9.6C7.4 7.2 7.8 4 10 1zM9.2 10.4C6.3 11.6 3 10.2 3 7.2c0-2.1 2.2-2.9 3.3-1.4-1 .1-1.6 1-1.1 2 .8 1.5 2.6 1.6 4 1zM10.8 10.4c2.9 1.2 6.2-.2 6.2-3.2 0-2.1-2.2-2.9-3.3-1.4 1 .1 1.6 1 1.1 2-.8 1.5-2.6 1.6-4 1zM5.8 10.6h8.4v1.7H5.8zM8.6 12.6h2.8l.9 4.4-2.3-1.6-2.3 1.6z"/></symbol></defs></svg>
+
+<!-- ============ EN-TÊTE (identique sur toutes les pages) ============ -->
+<header class="top">
+  <a class="marque" href="#home"><svg viewBox="0 0 39 26" aria-hidden="true"><path fill="#003DA5" d="M0 0h17v10.5H0zM22 0h17v10.5H22zM0 15.5h17V26H0zM22 15.5h17V26H22z"/></svg>Miro Lagueux</a>
+  <nav class="nav" id="nav">
+    <a href="#services" data-i18n="nav.services">Services</a>
+    <a href="#approach" data-i18n="nav.approach">Approche</a>
+    <a href="#about" data-i18n="nav.about">À propos</a>
+    <a href="offre.html" data-keep-lang data-i18n="nav.offer">Offre</a>
+    <a href="demos.html" data-keep-lang data-i18n="nav.demos">Démos</a>
+    <a href="#contact" data-i18n="nav.contact">Contact</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Langue" data-i18n-aria="aria.lang">
+    <button type="button" data-lang="fr" aria-pressed="true">FR</button>
+    <button type="button" data-lang="en" aria-pressed="false">EN</button>
+  </div>
+  <button class="menu-btn" type="button" aria-controls="nav" aria-expanded="false">Menu</button>
+</header>
+
+<main id="contenu">
+<!-- ============ ACCUEIL : la croix et la mise en situation ============ -->
+  <section class="croix" id="home">
+    <div class="champ champ-titre bleu"><h1 data-i18n="home.title">Des formations humaines, qui changent les comportements.</h1></div>
+    <div class="champ champ-scene scene s1" id="scene"><svg viewBox="0 0 800 450" role="img" aria-label="Mise en situation : une boîte est coincée dans un convoyeur" data-i18n-aria="sc.aria"><path d="M-800-600h2400V450H-800z" fill="#EAF0FC"/><path d="M-800 385h2400v700H-800z" fill="#B8C2D3"/><path d="M40 50h110v80H40zM170 50h110v80H170z" fill="#fff" opacity=".8"/>
+<rect x="215" y="278" width="285" height="36" rx="18" fill="#334155"/><g transform="translate(235 296)"><g class="ro"><circle r="13" fill="#64748B"/><path d="M-9 0h18" stroke="#CBD5E1" stroke-width="4"/></g></g><g transform="translate(275 296)"><g class="ro"><circle r="13" fill="#64748B"/><path d="M-9 0h18" stroke="#CBD5E1" stroke-width="4"/></g></g><g transform="translate(315 296)"><g class="ro"><circle r="13" fill="#64748B"/><path d="M-9 0h18" stroke="#CBD5E1" stroke-width="4"/></g></g><g transform="translate(355 296)"><g class="ro"><circle r="13" fill="#64748B"/><path d="M-9 0h18" stroke="#CBD5E1" stroke-width="4"/></g></g><g transform="translate(395 296)"><g class="ro"><circle r="13" fill="#64748B"/><path d="M-9 0h18" stroke="#CBD5E1" stroke-width="4"/></g></g><g transform="translate(435 296)"><g class="ro"><circle r="13" fill="#64748B"/><path d="M-9 0h18" stroke="#CBD5E1" stroke-width="4"/></g></g><g transform="translate(475 296)"><g class="ro"><circle r="13" fill="#64748B"/><path d="M-9 0h18" stroke="#CBD5E1" stroke-width="4"/></g></g><path d="M240 314h16v71h-16zM455 314h16v71h-16z" fill="#475569"/>
+<g transform="translate(225 232)"><g class="bx" ><rect width="52" height="46" rx="3" fill="#C98B4B"/><path d="M21 0h10v46h-10z" fill="#E8C08E"/></g></g><g transform="translate(300 232)"><g class="jam" id="j"><rect width="52" height="46" rx="3" fill="#C98B4B"/><path d="M21 0h10v46h-10z" fill="#E8C08E"/></g></g>
+<path d="M390 175h110v103H390z" fill="#94A3B8"/><path d="M390 175h110v16H390z" fill="#F59E0B"/><text data-i18n="sc.zone1" x="445" y="234" font-size="15" font-weight="700" text-anchor="middle" fill="#0E1116">ZONE</text><text data-i18n="sc.zone2" x="445" y="252" font-size="15" font-weight="700" text-anchor="middle" fill="#0E1116">DANGER</text>
+<g transform="translate(196 205)"><rect x="-14" y="-16" width="28" height="34" rx="4" fill="#475569"/><path d="M-4 18h8v162h-8z" fill="#475569"/><circle r="10" fill="#DC2626" id="sb"/></g>
+<g transform="translate(300 100)"><path d="M32 70v32h58" fill="none" stroke="#F59E0B" stroke-width="6" class="wire"/><rect width="64" height="70" rx="5" fill="#fff" stroke="#94A3B8" stroke-width="3"/><circle cx="32" cy="35" r="17" fill="#E2E5EA"/><g class="lever"><rect x="27" y="14" width="10" height="42" rx="5" fill="#0E1116"/></g><g transform="translate(58 44)"><g class="lock"><path d="M-9 0v-9a9 9 0 0 1 18 0v9" fill="none" stroke="#475569" stroke-width="5"/><rect x="-15" y="-2" width="30" height="25" rx="4" fill="#DC2626"/><text y="15" font-size="9.5" font-weight="700" text-anchor="middle" fill="#fff">MAYA</text></g></g></g><rect x="540" y="-600" width="22" height="985" fill="#7C8AA3"/>
+<g transform="translate(600 190)"><rect width="62" height="100" rx="6" fill="#475569"/><path d="M26 100h10v95h-10z" fill="#475569"/><circle cx="31" cy="30" r="13" fill="#16A34A" id="gb" class="o"/><text data-i18n="sc.start" x="31" y="60" font-size="11" text-anchor="middle" fill="#fff">DÉPART</text><circle cx="31" cy="80" r="8" id="la"/></g>
+<g transform="translate(110 184) scale(1 1)"><g id="maya" class="t"><path d="M-22 122h19v72h-19zM3 122h19v72h-19z" fill="#1F2937"/><path d="M-24 190h24v11h-24zM2 190h25v11h-25z" fill="#0E1116"/><rect x="-28" y="56" width="56" height="74" rx="15" fill="#1D4ED8"/><path d="M-20 62h9v62h-9zM11 62h9v62h-9z" fill="#FACC15"/><path d="M-26 98h52v8h-52z" fill="#E5E7EB"/><rect x="-8" y="42" width="16" height="20" fill="#B97A56"/><circle cy="25" r="25" fill="#B97A56"/><circle cx="8" cy="24" r="3"/><circle cx="19" cy="24" r="3"/><path class="mo" d="M7 36q7 5 13 0" fill="none" stroke="#0E1116" stroke-width="2.5" stroke-linecap="round"/><path d="M-28 15a28 25 0 0 1 56 0z" fill="#fff"/><path d="M-30 13h68v6h-68z" fill="#fff"/><g id="ma" class="t arm"><rect x="-8" y="62" width="17" height="62" rx="8.5" fill="#1D4ED8" stroke="#0E1116" stroke-opacity=".18"/><circle cx="0" cy="126" r="9" fill="#B97A56"/></g></g></g><g transform="translate(735 184) scale(-1 1)"><g id="luc" class="t"><path d="M-22 122h19v72h-19zM3 122h19v72h-19z" fill="#1F2937"/><path d="M-24 190h24v11h-24zM2 190h25v11h-25z" fill="#0E1116"/><rect x="-28" y="56" width="56" height="74" rx="15" fill="#475569"/><path d="M-20 62h9v62h-9zM11 62h9v62h-9z" fill="#FACC15"/><path d="M-26 98h52v8h-52z" fill="#E5E7EB"/><rect x="-8" y="42" width="16" height="20" fill="#F0C7A4"/><circle cy="25" r="25" fill="#F0C7A4"/><circle cx="8" cy="24" r="3"/><circle cx="19" cy="24" r="3"/><path class="mo" d="M7 36q7 5 13 0" fill="none" stroke="#0E1116" stroke-width="2.5" stroke-linecap="round"/><path d="M-28 15a28 25 0 0 1 56 0z" fill="#FACC15"/><path d="M-30 13h68v6h-68z" fill="#FACC15"/><g id="la2" class="t arm"><rect x="-8" y="62" width="17" height="62" rx="8.5" fill="#475569" stroke="#0E1116" stroke-opacity=".18"/><circle cx="0" cy="126" r="9" fill="#F0C7A4"/></g></g></g>
+<g id="b1" class="bb"><path d="M60 92h190a10 10 0 0 1 10 10v38a10 10 0 0 1-10 10H136l-14 18-4-18H60a10 10 0 0 1-10-10v-38a10 10 0 0 1 10-10z" fill="#fff" stroke="#0E1116" stroke-width="2"/><text data-i18n="sc.b1" x="155" y="127" font-size="14.5" font-weight="600" text-anchor="middle">Deux secondes, pas plus!</text></g>
+<g id="b2" class="bb"><path d="M580 82h195a10 10 0 0 1 10 10v44a10 10 0 0 1-10 10h-20l-8 20-10-20H580a10 10 0 0 1-10-10V92a10 10 0 0 1 10-10z" fill="#fff" stroke="#0E1116" stroke-width="2"/><text data-i18n="sc.b2a" x="677" y="109" font-size="16" font-weight="600" text-anchor="middle">Tiens, la ligne est</text><text data-i18n="sc.b2b" x="677" y="129" font-size="16" font-weight="600" text-anchor="middle">arrêtée. Je la repars.</text></g>
+<g id="hz" class="bb"><circle cx="330" cy="235" r="62" fill="none" stroke="#DC2626" stroke-width="6"/></g>
+<g id="st" class="bb"><rect x="250" y="28" width="280" height="70" rx="12" fill="#DC2626"/><text data-i18n="sc.stop" x="390" y="75" font-size="34" font-weight="800" text-anchor="middle" fill="#fff">ARRÊTEZ!</text></g>
+</svg></div>
+    <div class="champ champ-texte bleu">
+      <p class="intro" data-i18n="home.lead2">Tout le monde peut créer du contenu en quelques clics. Nous concevons du contenu de formation en ligne, clés en main, qui transforme durablement les pratiques au travail. Et nous en mesurons les résultats.</p>
+      <div class="actions"><a class="btn" href="#contact" data-i18n="home.cta">Parler de votre projet</a><a class="lien" href="demos.html" data-keep-lang data-i18n="home.demos">Essayer nos démos</a></div>
     </div>
-  </header>
-  <main class="stage">
-    <!-- 01 ACCUEIL -->
-    <section class="panel is-active" data-panel="home" aria-labelledby="t-home">
-      <div class="wrap">
-        <p class="eyebrow live" data-i18n="home.eyebrow">Contenu de formation en ligne · LMS · Linguistique</p>
-        <h1 id="t-home" tabindex="-1" data-i18n="home.title">Des formations humaines, qui <em>changent les comportements</em>.</h1>
-        <p class="lead" data-i18n="home.lead">Aujourd’hui, tout le monde peut créer du contenu en quelques clics. Ce qui compte, c’est la qualité et le côté humain, même avec l’IA et les technologies les plus récentes. Nous concevons du contenu de formation en ligne, clés en main, qui transforme durablement les pratiques au travail, et nous en mesurons les résultats.</p>
-        <div class="btns">
-          <a class="btn btn-primary" href="#services"><span data-i18n="home.cta1">Voir les services</span> <span aria-hidden="true">→</span></a>
-          <a class="btn btn-ghost" href="#contact"><span data-i18n="home.cta2">Nous joindre</span> <span aria-hidden="true">→</span></a>
-        </div>
+    <div class="champ jeu bleu" id="jeu" aria-live="polite">
+      <h2 tabindex="-1" data-i18n="g.q">10 h 12, ligne 3. Une boîte est coincée dans le convoyeur. Que faites-vous?</h2>
+      <div class="choix">
+        <button type="button" data-choix="vite" data-i18n="g.c1">J’arrête la machine et je dégage la boîte rapidement.</button>
+        <button type="button" data-choix="collegue" data-i18n="g.c2">Je demande à un collègue de surveiller le bouton de départ.</button>
+        <button type="button" data-choix="cadenas" data-i18n="g.c3">Je cadenasse la machine avant d’y toucher.</button>
       </div>
-    </section>
-    <!-- 02 SERVICES -->
-    <section class="panel" data-panel="services" aria-labelledby="t-services">
-      <div class="wrap">
-        <div class="head">
-          <div>
-            <p class="eyebrow" data-i18n="nav.services">Services</p>
-            <h2 id="t-services" tabindex="-1" data-i18n="services.title">Ce que nous livrons, clés en main.</h2>
-          </div>
-          <p class="sub" data-i18n="services.sub">De l’analyse des besoins à la mise en ligne dans votre LMS, nous prenons le projet en charge du début à la fin.</p>
-        </div>
-        <div class="grid svc">
-          <article class="card"><span class="n">01</span><h3 data-i18n="s1.t">Parcours de formation complets</h3><p data-i18n="s1.d">Nous concevons vos parcours d’apprentissage de A à Z : analyse des besoins, scénarisation, contenu, évaluations et mesure des résultats.</p><ul class="tags"><li data-i18n="t1a">Technopédagogie</li><li>Design</li><li data-i18n="t1c">Changement de comportement</li><li>Job aids</li></ul></article>
-          <article class="card"><span class="n">02</span><h3 data-i18n="s2.t">Formations et quiz interactifs SCORM</h3><p data-i18n="s2.d">Nous développons des modules et des quiz interactifs, livrés en SCORM et prêts à déployer dans votre LMS.</p><ul class="tags"><li data-i18n="t2a">Modules interactifs</li><li>Quiz</li><li>SCORM</li></ul></article>
-          <article class="card"><span class="n">03</span><h3 data-i18n="s3.t">Rédaction, traduction et localisation</h3><p data-i18n="s3.d">Nous rédigeons, révisons et adaptons vos contenus de formation, scripts et guides en français et en anglais.</p><ul class="tags"><li>FR ↔ EN</li></ul></article>
-          <article class="card"><span class="n">04</span><h3 data-i18n="s4.t">Intégration de contenu dans votre LMS</h3><p data-i18n="s4.d">Nous déposons et testons vos modules dans votre LMS, puis nous les mettons à jour au besoin, pour que votre contenu reste fiable et à jour.</p><ul class="tags"><li>SCORM</li><li data-i18n="t4b">Tests</li><li data-i18n="t4c">Mises à jour</li></ul></article>
-          <article class="card"><span class="n">05</span><h3 data-i18n="s5.t">Contenu assisté par l’IA, avec un regard humain</h3><p data-i18n="s5.d">Nous utilisons l’IA et les technologies récentes pour produire plus vite, puis nous y ajoutons l’expertise et le jugement humains qui garantissent la qualité et la justesse du propos.</p><ul class="tags"><li data-i18n="t5a">IA générative</li><li data-i18n="t5b">Synthèse vocale</li><li data-i18n="t5c">Narration humaine</li></ul></article>
-          <article class="card"><span class="n">06</span><h3 data-i18n="s6.t">Capsules, tutoriels et guides techniques</h3><p data-i18n="s6.d">Nous réalisons et montons des capsules vidéo, des tutoriels et des guides techniques clairs pour accompagner vos utilisateurs.</p><ul class="tags"><li data-i18n="t6a">Montage vidéo</li><li data-i18n="t6b">Capsules</li><li data-i18n="t6c">Tutoriels</li></ul></article>
-          <article class="card"><span class="n">07</span><h3 data-i18n="s7.t">Mesure et analyse des résultats</h3><p data-i18n="s7.d">Nous mesurons les acquis et l’application sur le terrain, puis nous analysons les données pour démontrer l’impact réel de la formation.</p><ul class="tags"><li data-i18n="t7a">Analyse de données</li><li data-i18n="t7b">Rapports</li></ul></article>
-          <article class="card"><span class="n">08</span><h3 data-i18n="s8.t">Formation</h3><p data-i18n="s8.d">Forts de notre expérience en formation, nous formons votre personnel en ligne, sur vos processus et vos façons de faire.</p><ul class="tags"><li data-i18n="t8a">Formation en ligne</li><li data-i18n="t8b">Processus</li></ul></article>
-        </div>
-      </div>
-    </section>
-    <!-- 03 APPROCHE -->
-    <section class="panel" data-panel="approach" aria-labelledby="t-approach">
-      <div class="wrap">
-        <div class="head">
-          <div>
-            <p class="eyebrow" data-i18n="nav.approach">Approche</p>
-            <h2 id="t-approach" tabindex="-1" data-i18n="approach.title">Créer du contenu est une chose. <em>Faire adopter des comportements et le mesurer</em>, c'en est une autre.</h2>
-          </div>
-          <p class="sub" data-i18n="approach.sub">Voici notre démarche dans un mandat complet de création d’un parcours de formation. Nous offrons aussi d’autres services, à la carte (voir l’onglet Offre).</p>
-        </div>
-        <ol class="steps">
-          <li class="step"><span class="n">01</span><h3 data-i18n="a1.t">Avant</h3><p data-i18n="a1.d">Analyser le projet avec vous et concevoir la formation sur papier.</p></li>
-          <li class="step"><span class="n">02</span><h3 data-i18n="a2.t">Au début</h3><p data-i18n="a2.d">Mesurer les capacités et les connaissances de départ des apprenants.</p></li>
-          <li class="step"><span class="n">03</span><h3 data-i18n="a3.t">Pendant</h3><p data-i18n="a3.d">Suivre la progression et ajuster en cours de route.</p></li>
-          <li class="step"><span class="n">04</span><h3 data-i18n="a4.t">À la fin</h3><p data-i18n="a4.d">Valider les acquis dès la formation terminée.</p></li>
-          <li class="step"><span class="n">05</span><h3 data-i18n="a5.t">Sur le terrain</h3><p data-i18n="a5.d">Mesurer l’application réelle en milieu de travail, quelque temps après.</p></li>
-        </ol>
-      </div>
-    </section>
-    <!-- 04 RÉALISATIONS -->
-    <section class="panel" data-panel="work" aria-labelledby="t-work">
-      <div class="wrap">
-        <div class="head">
-          <div>
-            <p class="eyebrow" data-i18n="nav.work">Réalisations</p>
-            <h2 id="t-work" tabindex="-1" data-i18n="work.title">Une expérience qui se mesure.</h2>
-          </div>
-        </div>
-        <div class="grid g2 stats">
-          <article class="card"><strong>10</strong><h3 data-i18n="w1.t">ans d’expérience</h3><p data-i18n="w1.d">en formation et en technologies d’apprentissage.</p></article>
-          <article class="card"><strong>100+</strong><h3 data-i18n="w2.t">projets LMS et de formation</h3><p data-i18n="w2.d">de petite à grande envergure, réalisés au fil de notre parcours professionnel.</p></article>
-        </div>
-        <ul class="chips clients">
-          <li data-i18n="k1">Ordres professionnels</li>
-          <li data-i18n="k2">Petites et moyennes entreprises</li>
-          <li data-i18n="k3">Services publics</li>
-          <li data-i18n="k4">Grandes entreprises</li>
-        </ul>
-        <ul class="chips edu">
-          <li data-i18n="e1">Éducation aux adultes</li>
-          <li data-i18n="e2">Cégeps</li>
-          <li data-i18n="e3">Universités</li>
-          <li data-i18n="e4">Formation professionnelle</li>
-          <li data-i18n="e5">Services aux entreprises</li>
-        </ul>
-      </div>
-    </section>
-    <!-- 05 À PROPOS -->
-    <section class="panel" data-panel="about" aria-labelledby="t-about">
-      <div class="wrap about">
-        <div>
-          <p class="eyebrow" data-i18n="nav.about">À propos</p>
-          <div class="person"><img src="miro.jpg" alt="" width="64" height="64"><div><strong>Miro Lagueux</strong><span data-i18n="about.role">Fondateur · technopédagogue et linguiste</span></div></div>
-          <h2 id="t-about" tabindex="-1" data-i18n="about.title">Linguistes de formation, technopédagogues de métier.</h2>
-          <p class="lead" data-i18n="about.p">Au fil de notre parcours, nous avons conçu du contenu de formation axé sur l’adoption de comportements durables pour de grandes entreprises, et participé à plus de 100 implantations LMS d’envergure. Aujourd’hui, nous mettons cette expérience au service de votre contenu de formation : conception, rédaction, intégration et mesure des résultats.</p>
-        </div>
-        <dl class="facts">
-          <div><dt data-i18n="about.l1">Formation</dt><dd data-i18n="about.v1">Linguistique et rédaction professionnelle, traduction, technopédagogie</dd></div>
-          <div><dt data-i18n="about.l2">Langues</dt><dd data-i18n="about.v2">Français · Anglais · Espagnol mexicain sur demande</dd></div>
-          <div>
-            <dt data-i18n="about.l3">Expertises</dt>
-            <dd class="chips">
-              <span>LMS</span>
-              <span data-i18n="c1">Langue et linguistique</span>
-              <span data-i18n="c2">Formation en ligne</span>
-              <span data-i18n="c3">Autoformation</span>
-              <span>SCORM</span>
-              <span data-i18n="c4">Design technopédagogique</span>
-              <span data-i18n="c5">IA générative</span>
-              <span>HTML / CSS</span>
-              <span data-i18n="c6">Analyse de données</span>
-              <span data-i18n="c7">Capsules de formation</span>
-              <span data-i18n="c8">Montage vidéo</span>
-              <span data-i18n="c9">Traitement sonore</span>
-            </dd>
-          </div>
-        </dl>
-      </div>
-    </section>
-    <!-- 08 CONTACT (06 et 07 = pages Offre et Démos) -->
-    <section class="panel" data-panel="contact" aria-labelledby="t-contact">
-      <div class="wrap">
-        <p class="eyebrow live" data-i18n="nav.contact">Contact</p>
-        <h1 id="t-contact" tabindex="-1" class="contact-title" data-i18n="contact.title">Un projet de formation? <br><em>Parlons-en.</em></h1>
-        <p class="lead" data-i18n="contact.p">Écrivez-nous par courriel ou sur LinkedIn. Parlez-nous de votre public, de vos objectifs et de votre échéancier.</p>
-        <div class="btns">
-          <a class="btn btn-primary" href="mailto:info@mirolagueux.com">info@mirolagueux.com <span aria-hidden="true">→</span></a>
-          <a class="btn btn-ghost" href="https://linkedin.com/in/mirolagueux" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
-        </div>
-        <p class="meta" data-i18n="contact.note">Aucun formulaire, aucun témoin (cookie), aucune donnée personnelle ni outil de suivi sur ce site.</p>
-      </div>
-    </section>
-  </main>
-  <!-- ============ PIED DE PAGE (identique sur toutes les pages) ============ -->
-  <footer class="bottom">
-    <span class="copy">
-      <span class="flags">
-        <svg class="flag" viewBox="0 0 48 32" role="img" aria-label="Drapeau du Québec" data-i18n-aria="aria.qc">
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="section" id="services" aria-labelledby="t-services">
+    <h2 id="t-services" data-i18n="services.title">Ce que nous livrons, clés en main.</h2>
+    <p class="intro" data-i18n="services.sub">De l’analyse des besoins à la mise en ligne dans votre LMS, nous prenons le projet en charge du début à la fin.</p>
+    <div class="services">
+      <div class="service"><h3 data-i18n="sv1">Concevoir</h3><div class="paire"><div><h4 data-i18n="s1.t">Parcours de formation complets</h4><p data-i18n="s1.d">Nous concevons vos parcours d’apprentissage de A à Z : analyse des besoins, scénarisation, contenu, évaluations et mesure des résultats.</p></div><div><h4 data-i18n="s3.t">Rédaction, traduction et localisation</h4><p data-i18n="s3.d">Nous rédigeons, révisons et adaptons vos contenus de formation, scripts et guides en français et en anglais.</p></div></div></div>
+      <div class="service"><h3 data-i18n="sv2">Produire</h3><div class="paire"><div><h4 data-i18n="s2.t">Formations et quiz interactifs SCORM</h4><p data-i18n="s2.d">Nous développons des modules et des quiz interactifs, livrés en SCORM et prêts à déployer dans votre LMS.</p></div><div><h4 data-i18n="s6.t">Capsules, tutoriels et guides techniques</h4><p data-i18n="s6.d">Nous réalisons et montons des capsules vidéo, des tutoriels et des guides techniques clairs pour accompagner vos utilisateurs.</p></div><div><h4 data-i18n="s5.t">Contenu assisté par l’IA, avec un regard humain</h4><p data-i18n="s5.d">Nous utilisons l’IA et les technologies récentes pour produire plus vite, puis nous y ajoutons l’expertise et le jugement humains qui garantissent la qualité et la justesse du propos.</p></div></div></div>
+      <div class="service"><h3 data-i18n="sv3">Déployer</h3><div class="paire"><div><h4 data-i18n="s4.t">Intégration de contenu dans votre LMS</h4><p data-i18n="s4.d">Nous déposons et testons vos modules dans votre LMS, puis nous les mettons à jour au besoin, pour que votre contenu reste fiable et à jour.</p></div><div><h4 data-i18n="s8.t">Formation</h4><p data-i18n="s8.d">Forts de notre expérience en formation, nous formons votre personnel en ligne, sur vos processus et vos façons de faire.</p></div></div></div>
+      <div class="service"><h3 data-i18n="sv4">Mesurer</h3><div class="paire"><div><h4 data-i18n="s7.t">Mesure et analyse des résultats</h4><p data-i18n="s7.d">Nous mesurons les acquis et l’application sur le terrain, puis nous analysons les données pour démontrer l’impact réel de la formation.</p></div></div></div>
+    </div>
+  </section>
+
+  <!-- ============ APPROCHE ============ -->
+  <section class="section approche" id="approach" aria-labelledby="t-approach">
+    <div class="tete">
+      <h2 id="t-approach" data-i18n="approach.title2">Créer du contenu est une chose. Faire adopter des comportements et le mesurer, c’en est une autre.</h2>
+      <p class="intro" data-i18n="approach.sub2">Voici notre démarche dans un mandat complet de création d’un parcours de formation. Nos autres services sont offerts à la carte.</p>
+    </div>
+    <ol class="temps">
+      <li><h3 data-i18n="a1.t">Avant</h3><p data-i18n="a1.d">Analyser le projet avec vous et concevoir la formation sur papier.</p></li>
+      <li><h3 data-i18n="a2.t">Au début</h3><p data-i18n="a2.d">Mesurer les capacités et les connaissances de départ des apprenants.</p></li>
+      <li><h3 data-i18n="a3.t">Pendant</h3><p data-i18n="a3.d">Suivre la progression et ajuster en cours de route.</p></li>
+      <li><h3 data-i18n="a4.t">À la fin</h3><p data-i18n="a4.d">Valider les acquis dès la formation terminée.</p></li>
+      <li class="terrain"><h3 data-i18n="a5.t">Sur le terrain</h3><p data-i18n="a5.d">Mesurer l’application réelle en milieu de travail, quelque temps après.</p></li>
+    </ol>
+  </section>
+
+  <!-- ============ RÉALISATIONS ============ -->
+  <section class="section experience" id="work" aria-labelledby="t-work">
+    <h2 id="t-work" data-i18n="nav.work">Réalisations</h2>
+    <p data-i18n="work.p">Dix ans d’expérience et plus de 100 projets LMS et de formation, pour des ordres professionnels, des PME, des services publics et de grandes entreprises. De l’éducation aux adultes à la formation professionnelle, du cégep à l’université, jusqu’aux services aux entreprises.</p>
+  </section>
+
+  <!-- ============ À PROPOS ============ -->
+  <section class="apropos" id="about" aria-labelledby="t-about">
+    <div class="photo"><img src="miro.jpg" alt="Miro Lagueux" width="1024" height="948" loading="lazy"></div>
+    <div class="texte">
+      <p class="qui"><strong>Miro Lagueux</strong><span data-i18n="about.role2">Fondateur, technopédagogue et linguiste</span></p>
+      <h2 id="t-about" data-i18n="about.title">Linguistes de formation, technopédagogues de métier.</h2>
+      <p class="intro" data-i18n="about.p">Au fil de notre parcours, nous avons conçu du contenu de formation axé sur l’adoption de comportements durables pour de grandes entreprises, et participé à plus de 100 implantations LMS d’envergure. Aujourd’hui, nous mettons cette expérience au service de votre contenu de formation : conception, rédaction, intégration et mesure des résultats.</p>
+      <dl class="faits">
+        <div><dt data-i18n="about.l1">Formation</dt><dd data-i18n="about.v1">Linguistique et rédaction professionnelle, traduction, technopédagogie</dd></div>
+        <div><dt data-i18n="about.l2">Langues</dt><dd data-i18n="about.v2b">Français et anglais. Espagnol mexicain sur demande.</dd></div>
+        <div><dt data-i18n="about.l3">Expertises</dt><dd data-i18n="about.v3">Design technopédagogique, LMS et SCORM, formation en ligne et autoformation, langue et linguistique, IA générative, analyse de données, capsules de formation, montage vidéo, traitement sonore, HTML et CSS.</dd></div>
+      </dl>
+    </div>
+  </section>
+  <div style="height:var(--croix)"></div>
+
+  <!-- ============ CONTACT (identique sur toutes les pages) ============ -->
+  <section class="contact bleu" id="contact" aria-labelledby="t-contact">
+    <h2 id="t-contact" data-i18n="contact.title">Un projet de formation? <br>Parlons-en.</h2>
+    <p class="intro" data-i18n="contact.p2">Parlez-nous de votre public, de vos objectifs et de votre échéancier. Nous vous répondons avec une estimation écrite sous 2 jours ouvrables.</p>
+    <div class="courriel">
+      <a href="mailto:info@mirolagueux.com?subject=Demande%20d%E2%80%99estimation" data-i18n-mail>info@mirolagueux.com</a>
+      <button type="button" class="btn" id="copier" data-i18n="copy">Copier l’adresse</button>
+      <a class="lien" href="https://linkedin.com/in/mirolagueux" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </section>
+</main>
+
+<!-- ============ PIED DE PAGE (identique sur toutes les pages) ============ -->
+<footer class="pied">
+  <span class="drapeaux"><svg class="flag" viewBox="0 0 48 32" role="img" aria-label="Drapeau du Québec" data-i18n-aria="aria.qc">
           <rect width="48" height="32" fill="#003DA5"/>
           <rect x="21" width="6" height="32" fill="#fff"/><rect y="13" width="48" height="6" fill="#fff"/>
           <use href="#fleur" x="4" y="1" width="13" height="11"/><use href="#fleur" x="31" y="1" width="13" height="11"/>
@@ -193,26 +144,18 @@
           <rect width="9600" height="4800" fill="#D52B1E"/>
           <rect x="2400" width="4800" height="4800" fill="#fff"/>
           <path fill="#D52B1E" d="M4890 4430l-45-863a95 95 0 0 1 111-98l859 151-116-320a65 65 0 0 1 20-73l941-762-212-99a65 65 0 0 1-34-79l186-572-542 115a65 65 0 0 1-73-38l-105-247-423 454a65 65 0 0 1-111-57l204-1052-327 189a65 65 0 0 1-91-27l-332-652-332 652a65 65 0 0 1-91 27l-327-189 204 1052a65 65 0 0 1-111 57l-423-454-105 247a65 65 0 0 1-73 38l-542-115 186 572a65 65 0 0 1-34 79l-212 99 941 762a65 65 0 0 1 20 73l-116 320 859-151a95 95 0 0 1 111 98l-45 863z"/>
-        </svg>
-      </span>
-      <span class="copytext">© <span id="year">2026</span> Miro Lagueux</span>
-    </span>
-    <div class="pager">
-      <button type="button" class="arrow" id="prev" aria-label="Section précédente" data-i18n-aria="aria.prev">←</button>
-      <span class="count"><b id="cur">01</b> / <span id="tot">08</span></span>
-      <span class="bar"><span id="bar"></span></span>
-      <button type="button" class="arrow" id="next" aria-label="Section suivante" data-i18n-aria="aria.next">→</button>
-    </div>
-    <button type="button" class="link" id="legalOpen" data-i18n="legal.link">Confidentialité</button>
-  </footer>
-</div>
-<!-- ============ CONFIDENTIALITÉ (identique sur toutes les pages) ============ -->
+        </svg></span>
+  <span>© <span id="year">2026</span> Miro Lagueux</span>
+  <span data-i18n="foot.note">Aucun formulaire, aucun témoin, aucun outil de suivi sur ce site.</span>
+  <button type="button" class="lien" id="legalOpen" data-i18n="legal.link">Confidentialité</button>
+</footer>
 <dialog id="legal" aria-labelledby="legalTitle">
   <h2 id="legalTitle" data-i18n="legal.title">Confidentialité et mentions légales</h2>
-  <p data-i18n="legal.p1">Ce site ne recueille aucun renseignement personnel. Il n’utilise aucun formulaire, aucun témoin (cookie), aucun outil d’analyse ni traceur tiers, et ne charge aucune police ni aucun script externe.</p>
+  <p data-i18n="legal.p1">Ce site ne recueille aucun renseignement personnel. Il n’utilise aucun formulaire, aucun témoin (cookie), aucun outil d’analyse ni traceur tiers. Ses polices et ses scripts sont hébergés sur le site même.</p>
+  <p data-i18n="legal.p1b">Une exception : la démo Cadenassage est hébergée sur une plateforme de formation externe. Elle se charge seulement si vous la démarrez, et cette plateforme reçoit alors les données techniques usuelles de connexion.</p>
   <p data-i18n="legal.p2">L’hébergeur peut conserver des journaux techniques usuels (comme l’adresse IP et le type de navigateur) à des fins de sécurité et de fonctionnement.</p>
   <p data-i18n="legal.p3">Votre choix de langue est conservé uniquement dans l’adresse de la page. Site publié par Miro Lagueux.</p>
-  <button type="button" class="btn btn-primary" id="legalClose" data-i18n="legal.close">Fermer</button>
+  <button type="button" class="btn" id="legalClose" data-i18n="legal.close">Fermer</button>
 </dialog>
 </body>
 </html>

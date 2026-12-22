@@ -2,159 +2,108 @@
 <html lang="fr">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Démos — Miro Lagueux</title>
-  <meta name="description" content="Démos de styles de formation en ligne : quiz, blocs modulaires personnalisés, job aid interactif, narration, tutoriel vidéo et scénario.">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Démos de formation en ligne à essayer : module complet sur le cadenassage, blocs modulaires, tutoriel vidéo, quiz interactif, job aid et narration.">
+  <meta name="theme-color" content="#003DA5">
+  <link rel="canonical" href="https://mirolagueux.com/demos">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Démos — Miro Lagueux">
-  <meta property="og:description" content="Comparez les styles de formation en ligne et essayez nos démos.">
-  <meta property="og:image" content="https://mirolagueux.com/og-image.png">
+  <meta property="og:description" content="Essayez nos démos de formation en ligne.">
+  <meta property="og:image" content="https://mirolagueux.com/og-image.png?v=23">
   <meta property="og:url" content="https://mirolagueux.com/demos">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="miro.jpg">
-  <link rel="stylesheet" href="styles.css?v=22">
-  <script src="script.js?v=22" defer></script>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/mona-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=23">
+  <script src="script.js?v=23" defer></script>
 </head>
-<body class="page-sub page-demos" data-page="demos">
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <defs>
-    <symbol id="fleur" viewBox="0 0 20 20">
-      <path fill="#fff" d="M10 1c2.2 3 2.6 6.2 0 9.6C7.4 7.2 7.8 4 10 1zM9.2 10.4C6.3 11.6 3 10.2 3 7.2c0-2.1 2.2-2.9 3.3-1.4-1 .1-1.6 1-1.1 2 .8 1.5 2.6 1.6 4 1zM10.8 10.4c2.9 1.2 6.2-.2 6.2-3.2 0-2.1-2.2-2.9-3.3-1.4 1 .1 1.6 1 1.1 2-.8 1.5-2.6 1.6-4 1zM5.8 10.6h8.4v1.7H5.8zM8.6 12.6h2.8l.9 4.4-2.3-1.6-2.3 1.6z"/>
-    </symbol>
-  </defs>
-</svg>
-<div class="app">
-  <!-- ============ EN-TÊTE (identique sur toutes les pages) ============ -->
-  <header class="top">
-    <a class="brand" href="index.html" data-keep-lang>
-      <img src="miro.jpg" alt="Miro Lagueux" width="36" height="36">
-      <span>Miro Lagueux<b>.</b></span>
-    </a>
-    <nav class="nav" id="nav">
-      <a href="index.html#home" data-step="home" data-keep-lang><i>01</i><span data-i18n="nav.home">Accueil</span></a>
-      <a href="index.html#services" data-step="services" data-keep-lang><i>02</i><span data-i18n="nav.services">Services</span></a>
-      <a href="index.html#approach" data-step="approach" data-keep-lang><i>03</i><span data-i18n="nav.approach">Approche</span></a>
-      <a href="index.html#work" data-step="work" data-keep-lang><i>04</i><span data-i18n="nav.work">Réalisations</span></a>
-      <a href="index.html#about" data-step="about" data-keep-lang><i>05</i><span data-i18n="nav.about">À propos</span></a>
-      <a href="offre.html" data-step="offre" data-keep-lang><i>06</i><span data-i18n="nav.offer">Offre</span></a>
-      <a href="demos.html" data-step="demos" data-keep-lang aria-current="page"><i>07</i><span data-i18n="nav.demos">Démos</span></a>
-      <a href="index.html#contact" data-step="contact" data-keep-lang><i>08</i><span data-i18n="nav.contact">Contact</span></a>
-    </nav>
-    <div class="tools">
-      <div class="lang" role="group" aria-label="Langue" data-i18n-aria="aria.lang">
-        <button type="button" data-lang="fr" aria-pressed="true">FR</button>
-        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+<body data-page="demos">
+<a class="saut" href="#contenu" data-i18n="skip">Aller au contenu</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="fleur" viewBox="0 0 20 20"><path fill="#fff" d="M10 1c2.2 3 2.6 6.2 0 9.6C7.4 7.2 7.8 4 10 1zM9.2 10.4C6.3 11.6 3 10.2 3 7.2c0-2.1 2.2-2.9 3.3-1.4-1 .1-1.6 1-1.1 2 .8 1.5 2.6 1.6 4 1zM10.8 10.4c2.9 1.2 6.2-.2 6.2-3.2 0-2.1-2.2-2.9-3.3-1.4 1 .1 1.6 1 1.1 2-.8 1.5-2.6 1.6-4 1zM5.8 10.6h8.4v1.7H5.8zM8.6 12.6h2.8l.9 4.4-2.3-1.6-2.3 1.6z"/></symbol></defs></svg>
+
+<!-- ============ EN-TÊTE (identique sur toutes les pages) ============ -->
+<header class="top">
+  <a class="marque" href="index.html" data-keep-lang><svg viewBox="0 0 39 26" aria-hidden="true"><path fill="#003DA5" d="M0 0h17v10.5H0zM22 0h17v10.5H22zM0 15.5h17V26H0zM22 15.5h17V26H22z"/></svg>Miro Lagueux</a>
+  <nav class="nav" id="nav">
+    <a href="index.html#services" data-keep-lang data-i18n="nav.services">Services</a>
+    <a href="index.html#approach" data-keep-lang data-i18n="nav.approach">Approche</a>
+    <a href="index.html#about" data-keep-lang data-i18n="nav.about">À propos</a>
+    <a href="offre.html" data-keep-lang data-i18n="nav.offer">Offre</a>
+    <a href="demos.html" data-keep-lang aria-current="page" data-i18n="nav.demos">Démos</a>
+    <a href="#contact" data-i18n="nav.contact">Contact</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Langue" data-i18n-aria="aria.lang">
+    <button type="button" data-lang="fr" aria-pressed="true">FR</button>
+    <button type="button" data-lang="en" aria-pressed="false">EN</button>
+  </div>
+  <button class="menu-btn" type="button" aria-controls="nav" aria-expanded="false">Menu</button>
+</header>
+
+<main id="contenu">
+<section class="ouverture bleu">
+    <h1 data-i18n="dm.title2">Essayez avant de choisir.</h1>
+    <p class="intro" data-i18n="dm.lead2">Chaque style répond à un besoin différent. Comparez-les ici même, puis dites-nous celui qui convient à votre public.</p>
+  </section>
+
+  <!-- ============ SALLE D'ESSAI ============ -->
+  <section class="essai" aria-label="Démos">
+    <nav aria-label="Choix de la démo" data-i18n-aria="dm.nav" class="choix-demo"><ul>
+        <li><a href="https://l.scormstack.io/VmnoZySbhwo2Y" data-demo="cadenassage" data-type="affiche"><b data-i18n="dm.cadenassage.t">Cadenassage : 5 étapes avant d’intervenir</b><span data-i18n="dm.cadenassage.s">Module complet en SST</span></a></li>
+        <li><a href="exemples/microapprentissage/index.html" data-demo="blocs" data-type="cadre"><b data-i18n="dm.blocs.t">Blocs modulaires personnalisés</b><span data-i18n="dm.blocs.s">Format flexible</span></a></li>
+        <li><a href="exemples/tutoriel/tutoriel.mp4" data-demo="tutoriel" data-type="video"><b data-i18n="dm.tutoriel.t">Tutoriel vidéo</b><span data-i18n="dm.tutoriel.s">Capsule vidéo</span></a></li>
+        <li><a href="exemples/quiz-interactif/index.html" data-demo="quiz" data-type="cadre"><b data-i18n="dm.quiz.t">Quiz interactif</b><span data-i18n="dm.quiz.s">Évaluation</span></a></li>
+        <li><a href="exemples/job-aid-par5/index.html" data-demo="jobaid" data-type="telephone"><b data-i18n="dm.jobaid.t">Job aid interactif : PAR 5 en SST</b><span data-i18n="dm.jobaid.s">Outil de soutien sur cellulaire</span></a></li>
+        <li><a href="exemples/demo-voix/demo-voix.mp3" data-demo="voix" data-type="audio"><b data-i18n="dm.voix.t">Narration IA nouvelle génération</b><span data-i18n="dm.voix.s">Synthèse vocale</span></a></li>
+    </ul></nav>
+    <div class="scene-demo bleu">
+      <div class="barre">
+        <div><h2 id="demo-titre">Cadenassage : 5 étapes avant d’intervenir</h2><p id="demo-desc">Une mise en situation animée et narrée, un schéma des cinq étapes, une activité et un quiz. Ce module ne remplace ni la formation exigée par l’employeur ni la procédure écrite de chaque machine.</p></div>
+        <a class="lien" id="demo-plein" href="https://l.scormstack.io/VmnoZySbhwo2Y" target="_blank" rel="noopener" data-i18n="dm.full">Ouvrir en plein écran</a>
       </div>
-      <button class="menu-btn" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu" data-i18n-aria="aria.menu">
-        <span></span><span></span>
-      </button>
+      <div class="ecran" id="ecran">
+        <div class="affiche" id="affiche">
+          <div class="scene s1"><svg viewBox="0 0 800 450" role="img" aria-label="Mise en situation : une boîte est coincée dans un convoyeur" data-i18n-aria="sc.aria"><path d="M-800-600h2400V450H-800z" fill="#EAF0FC"/><path d="M-800 385h2400v700H-800z" fill="#B8C2D3"/><path d="M40 50h110v80H40zM170 50h110v80H170z" fill="#fff" opacity=".8"/>
+<rect x="215" y="278" width="285" height="36" rx="18" fill="#334155"/><g transform="translate(235 296)"><g class="ro"><circle r="13" fill="#64748B"/><path d="M-9 0h18" stroke="#CBD5E1" stroke-width="4"/></g></g><g transform="translate(275 296)"><g class="ro"><circle r="13" fill="#64748B"/><path d="M-9 0h18" stroke="#CBD5E1" stroke-width="4"/></g></g><g transform="translate(315 296)"><g class="ro"><circle r="13" fill="#64748B"/><path d="M-9 0h18" stroke="#CBD5E1" stroke-width="4"/></g></g><g transform="translate(355 296)"><g class="ro"><circle r="13" fill="#64748B"/><path d="M-9 0h18" stroke="#CBD5E1" stroke-width="4"/></g></g><g transform="translate(395 296)"><g class="ro"><circle r="13" fill="#64748B"/><path d="M-9 0h18" stroke="#CBD5E1" stroke-width="4"/></g></g><g transform="translate(435 296)"><g class="ro"><circle r="13" fill="#64748B"/><path d="M-9 0h18" stroke="#CBD5E1" stroke-width="4"/></g></g><g transform="translate(475 296)"><g class="ro"><circle r="13" fill="#64748B"/><path d="M-9 0h18" stroke="#CBD5E1" stroke-width="4"/></g></g><path d="M240 314h16v71h-16zM455 314h16v71h-16z" fill="#475569"/>
+<g transform="translate(225 232)"><g class="bx" ><rect width="52" height="46" rx="3" fill="#C98B4B"/><path d="M21 0h10v46h-10z" fill="#E8C08E"/></g></g><g transform="translate(300 232)"><g class="jam" id="j"><rect width="52" height="46" rx="3" fill="#C98B4B"/><path d="M21 0h10v46h-10z" fill="#E8C08E"/></g></g>
+<path d="M390 175h110v103H390z" fill="#94A3B8"/><path d="M390 175h110v16H390z" fill="#F59E0B"/><text data-i18n="sc.zone1" x="445" y="234" font-size="15" font-weight="700" text-anchor="middle" fill="#0E1116">ZONE</text><text data-i18n="sc.zone2" x="445" y="252" font-size="15" font-weight="700" text-anchor="middle" fill="#0E1116">DANGER</text>
+<g transform="translate(196 205)"><rect x="-14" y="-16" width="28" height="34" rx="4" fill="#475569"/><path d="M-4 18h8v162h-8z" fill="#475569"/><circle r="10" fill="#DC2626" id="sb"/></g>
+<g transform="translate(300 100)"><path d="M32 70v32h58" fill="none" stroke="#F59E0B" stroke-width="6" class="wire"/><rect width="64" height="70" rx="5" fill="#fff" stroke="#94A3B8" stroke-width="3"/><circle cx="32" cy="35" r="17" fill="#E2E5EA"/><g class="lever"><rect x="27" y="14" width="10" height="42" rx="5" fill="#0E1116"/></g><g transform="translate(58 44)"><g class="lock"><path d="M-9 0v-9a9 9 0 0 1 18 0v9" fill="none" stroke="#475569" stroke-width="5"/><rect x="-15" y="-2" width="30" height="25" rx="4" fill="#DC2626"/><text y="15" font-size="9.5" font-weight="700" text-anchor="middle" fill="#fff">MAYA</text></g></g></g><rect x="540" y="-600" width="22" height="985" fill="#7C8AA3"/>
+<g transform="translate(600 190)"><rect width="62" height="100" rx="6" fill="#475569"/><path d="M26 100h10v95h-10z" fill="#475569"/><circle cx="31" cy="30" r="13" fill="#16A34A" id="gb" class="o"/><text data-i18n="sc.start" x="31" y="60" font-size="11" text-anchor="middle" fill="#fff">DÉPART</text><circle cx="31" cy="80" r="8" id="la"/></g>
+<g transform="translate(110 184) scale(1 1)"><g id="maya" class="t"><path d="M-22 122h19v72h-19zM3 122h19v72h-19z" fill="#1F2937"/><path d="M-24 190h24v11h-24zM2 190h25v11h-25z" fill="#0E1116"/><rect x="-28" y="56" width="56" height="74" rx="15" fill="#1D4ED8"/><path d="M-20 62h9v62h-9zM11 62h9v62h-9z" fill="#FACC15"/><path d="M-26 98h52v8h-52z" fill="#E5E7EB"/><rect x="-8" y="42" width="16" height="20" fill="#B97A56"/><circle cy="25" r="25" fill="#B97A56"/><circle cx="8" cy="24" r="3"/><circle cx="19" cy="24" r="3"/><path class="mo" d="M7 36q7 5 13 0" fill="none" stroke="#0E1116" stroke-width="2.5" stroke-linecap="round"/><path d="M-28 15a28 25 0 0 1 56 0z" fill="#fff"/><path d="M-30 13h68v6h-68z" fill="#fff"/><g id="ma" class="t arm"><rect x="-8" y="62" width="17" height="62" rx="8.5" fill="#1D4ED8" stroke="#0E1116" stroke-opacity=".18"/><circle cx="0" cy="126" r="9" fill="#B97A56"/></g></g></g><g transform="translate(735 184) scale(-1 1)"><g id="luc" class="t"><path d="M-22 122h19v72h-19zM3 122h19v72h-19z" fill="#1F2937"/><path d="M-24 190h24v11h-24zM2 190h25v11h-25z" fill="#0E1116"/><rect x="-28" y="56" width="56" height="74" rx="15" fill="#475569"/><path d="M-20 62h9v62h-9zM11 62h9v62h-9z" fill="#FACC15"/><path d="M-26 98h52v8h-52z" fill="#E5E7EB"/><rect x="-8" y="42" width="16" height="20" fill="#F0C7A4"/><circle cy="25" r="25" fill="#F0C7A4"/><circle cx="8" cy="24" r="3"/><circle cx="19" cy="24" r="3"/><path class="mo" d="M7 36q7 5 13 0" fill="none" stroke="#0E1116" stroke-width="2.5" stroke-linecap="round"/><path d="M-28 15a28 25 0 0 1 56 0z" fill="#FACC15"/><path d="M-30 13h68v6h-68z" fill="#FACC15"/><g id="la2" class="t arm"><rect x="-8" y="62" width="17" height="62" rx="8.5" fill="#475569" stroke="#0E1116" stroke-opacity=".18"/><circle cx="0" cy="126" r="9" fill="#F0C7A4"/></g></g></g>
+<g id="b1" class="bb"><path d="M60 92h190a10 10 0 0 1 10 10v38a10 10 0 0 1-10 10H136l-14 18-4-18H60a10 10 0 0 1-10-10v-38a10 10 0 0 1 10-10z" fill="#fff" stroke="#0E1116" stroke-width="2"/><text data-i18n="sc.b1" x="155" y="127" font-size="14.5" font-weight="600" text-anchor="middle">Deux secondes, pas plus!</text></g>
+<g id="b2" class="bb"><path d="M580 82h195a10 10 0 0 1 10 10v44a10 10 0 0 1-10 10h-20l-8 20-10-20H580a10 10 0 0 1-10-10V92a10 10 0 0 1 10-10z" fill="#fff" stroke="#0E1116" stroke-width="2"/><text data-i18n="sc.b2a" x="677" y="109" font-size="16" font-weight="600" text-anchor="middle">Tiens, la ligne est</text><text data-i18n="sc.b2b" x="677" y="129" font-size="16" font-weight="600" text-anchor="middle">arrêtée. Je la repars.</text></g>
+<g id="hz" class="bb"><circle cx="330" cy="235" r="62" fill="none" stroke="#DC2626" stroke-width="6"/></g>
+<g id="st" class="bb"><rect x="250" y="28" width="280" height="70" rx="12" fill="#DC2626"/><text data-i18n="sc.stop" x="390" y="75" font-size="34" font-weight="800" text-anchor="middle" fill="#fff">ARRÊTEZ!</text></g>
+</svg></div>
+          <div class="depart"><p data-i18n="dm.start.p">Trois courtes leçons. Le son est conseillé.</p><button type="button" class="btn" id="demarrer" data-i18n="dm.start">Démarrer la formation</button></div>
+        </div>
+      </div>
     </div>
-  </header>
-  <main class="scroll">
-    <!-- ============ INTRO ============ -->
-    <section class="hero wrap">
-      <p class="eyebrow" data-i18n="dm.eyebrow">Démos</p>
-      <h1 data-i18n="dm.title">Choisissez <em>votre style</em>.</h1>
-      <p class="lead" data-i18n="dm.lead">Chaque style répond à un besoin différent. Essayez les démos, comparez-les, puis dites-nous celui qui convient à votre public : nous nous occupons du reste.</p>
-      <div class="notice" role="note">
-        <span class="notice-icon" aria-hidden="true"></span>
-        <div>
-          <p class="notice-t" data-i18n="dm.notice.t">Des exemples d’activités, pas des formations complètes</p>
-          <p data-i18n="dm.notice.d">Ces démos utilisent du contenu fictif. Elles donnent un aperçu de la forme que peuvent prendre les activités de formation, parmi bien d’autres possibilités. Ce ne sont ni des formations complètes ni des parcours : seulement des exemples d’activités. Vos formations, elles, seront bâties sur mesure à partir de votre contenu, de votre public et de votre image. D’autres démos s’ajouteront bientôt, et nous pouvons aussi vous présenter des exemples lors d’un appel découverte.</p>
-        </div>
-      </div>
-    </section>
-    <!-- ============ DÉMOS ============ -->
-    <section class="wrap block" aria-labelledby="t-demos">
-      <div class="head">
-        <div>
-          <p class="eyebrow" data-i18n="dm.list.eyebrow">Styles</p>
-          <h2 id="t-demos" data-i18n="dm.list.title">Un aperçu de chaque style.</h2>
-        </div>
-      </div>
-      <div class="demos">
-        <article class="demo is-live">
-          <a class="demo-visual" href="exemples/microapprentissage/index.html" target="_blank" rel="noopener" aria-label="Ouvrir la démo des blocs modulaires personnalisés dans un nouvel onglet" data-i18n-aria="dm.d1.aria">
-            <span class="play" aria-hidden="true"></span><span data-i18n="dm.v1">Blocs modulaires</span>
-          </a>
-          <div class="demo-body">
-            <p class="plan-tag" data-i18n="dm.d1.tag">Format flexible</p>
-            <h3 data-i18n="dm.d1.t">Blocs modulaires personnalisés</h3>
-            <p data-i18n="dm.d1.d">Des blocs de contenu épurés et adaptatifs, assemblés selon votre besoin : une courte capsule de microapprentissage ou une formation complète, sur ordinateur comme sur téléphone.</p>
-            <a class="demo-btn" href="exemples/microapprentissage/index.html" target="_blank" rel="noopener"><span data-i18n="dm.try">Essayer la démo</span> <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-        <article class="demo is-live">
-          <video class="demo-video" controls preload="metadata" playsinline aria-label="Démo de tutoriel vidéo" data-i18n-aria="dm.d4.aria">
-            <source src="exemples/tutoriel/tutoriel.mp4" type="video/mp4">
-            <a href="exemples/tutoriel/tutoriel.mp4" data-i18n="dm.d4.fallback">Télécharger la vidéo</a>
-          </video>
-          <div class="demo-body">
-            <p class="plan-tag" data-i18n="dm.d4.tag">Capsules vidéo</p>
-            <h3 data-i18n="dm.d4.t">Tutoriel vidéo</h3>
-            <p data-i18n="dm.d4.d">Un tutoriel clair et soigné, qui guide l’utilisateur pas à pas dans une tâche. Lancez la vidéo ou affichez-la en plein écran.</p>
-          </div>
-        </article>
-        <article class="demo is-live">
-          <a class="demo-visual" href="exemples/quiz-interactif/index.html" target="_blank" rel="noopener" aria-label="Ouvrir la démo du quiz dans un nouvel onglet" data-i18n-aria="dm.d3.aria">
-            <span class="play" aria-hidden="true"></span><span data-i18n="dm.v3">Quiz</span>
-          </a>
-          <div class="demo-body">
-            <p class="plan-tag" data-i18n="dm.d3.tag">Évaluation</p>
-            <h3 data-i18n="dm.d3.t">Quiz interactif</h3>
-            <p data-i18n="dm.d3.d">Des questions variées avec rétroaction immédiate, pour valider les acquis.</p>
-            <a class="demo-btn" href="exemples/quiz-interactif/index.html" target="_blank" rel="noopener"><span data-i18n="dm.try">Essayer la démo</span> <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-        <article class="demo is-live">
-          <a class="demo-visual" href="exemples/job-aid-par5/index.html" target="_blank" rel="noopener" aria-label="Ouvrir la démo du job aid dans un nouvel onglet" data-i18n-aria="dm.d6.aria">
-            <span class="play" aria-hidden="true"></span><span data-i18n="dm.v6">Job aid</span>
-          </a>
-          <div class="demo-body">
-            <p class="plan-tag" data-i18n="dm.d6.tag">Outils de soutien</p>
-            <h3 data-i18n="dm.d6.t">Job aid interactif : PAR 5 en SST</h3>
-            <p data-i18n="dm.d6.d">Une fiche à remplir sur cellulaire avant une tâche, à télécharger en PDF ou à envoyer à son supérieur par courriel.</p>
-            <a class="demo-btn" href="exemples/job-aid-par5/index.html" target="_blank" rel="noopener"><span data-i18n="dm.try">Essayer la démo</span> <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-        <article class="demo is-live">
-          <div class="demo-visual voice-visual" aria-hidden="true">
-            <span class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span data-i18n="dm.v5">Voix</span>
-          </div>
-          <div class="demo-body">
-            <p class="plan-tag" data-i18n="dm.d5.tag">Narration</p>
-            <h3 data-i18n="dm.d5.t">Narration IA nouvelle génération</h3>
-            <p data-i18n="dm.d5.d">Une voix naturelle, fluide et localisée. Écoutez la présentation de nos services.</p>
-            <audio class="demo-audio" controls preload="none" src="exemples/demo-voix/demo-voix.mp3" aria-label="Démo de narration" data-i18n-aria="dm.d5.aria"></audio>
-          </div>
-        </article>
-        <article class="demo">
-          <div class="demo-visual" aria-hidden="true"><span data-i18n="dm.v2">Scénario</span></div>
-          <div class="demo-body">
-            <p class="plan-tag" data-i18n="dm.d2.tag">Mise en situation</p>
-            <h3 data-i18n="dm.d2.t">Scénario à embranchements</h3>
-            <p data-i18n="dm.d2.d">Une mise en situation où chaque choix a des conséquences, pour pratiquer les bons comportements.</p>
-            <span class="soon" data-i18n="dm.soon">Bientôt disponible</span>
-          </div>
-        </article>
-      </div>
-    </section>
-    <!-- ============ CONTACT ============ -->
-    <section class="wrap cta" aria-labelledby="t-cta">
-      <h2 id="t-cta" data-i18n="dm.cta.title">Envie de voir un exemple <br><em>dès maintenant?</em></h2>
-      <p class="lead" data-i18n="dm.cta.lead">Écrivez-nous : nous vous présentons des exemples adaptés à votre besoin lors d’un appel de 30 minutes, sans frais.</p>
-      <div class="btns">
-        <a class="btn btn-primary" href="mailto:info@mirolagueux.com?subject=Demande%20d%E2%80%99estimation" data-i18n-mail>info@mirolagueux.com <span aria-hidden="true">→</span></a>
-        <a class="btn btn-ghost" href="offre.html" data-keep-lang><span data-i18n="dm.cta.offer">Voir l’offre de services</span> <span aria-hidden="true">→</span></a>
-      </div>
-    </section>
-  </main>
-  <!-- ============ PIED DE PAGE (identique sur toutes les pages) ============ -->
-  <footer class="bottom">
-    <span class="copy">
-      <span class="flags">
-        <svg class="flag" viewBox="0 0 48 32" role="img" aria-label="Drapeau du Québec" data-i18n-aria="aria.qc">
+  </section>
+
+  <section class="section" aria-labelledby="t-notice">
+    <div class="deux">
+      <h2 id="t-notice" data-i18n="dm.notice.t2">Vos formations seront bâties sur mesure.</h2>
+      <p class="intro" style="margin:0" data-i18n="dm.notice.d2">Ces démos utilisent des situations fictives et donnent un aperçu des formes que peut prendre une activité de formation. Les vôtres partiront de votre contenu, de votre public et de votre image. D’autres démos s’ajouteront, et nous pouvons vous présenter des exemples adaptés à votre besoin lors d’un appel de 30 minutes, sans frais.</p>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT (identique sur toutes les pages) ============ -->
+  <section class="contact bleu" id="contact" aria-labelledby="t-contact">
+    <h2 id="t-contact" data-i18n="contact.title">Un projet de formation? <br>Parlons-en.</h2>
+    <p class="intro" data-i18n="contact.p2">Parlez-nous de votre public, de vos objectifs et de votre échéancier. Nous vous répondons avec une estimation écrite sous 2 jours ouvrables.</p>
+    <div class="courriel">
+      <a href="mailto:info@mirolagueux.com?subject=Demande%20d%E2%80%99estimation" data-i18n-mail>info@mirolagueux.com</a>
+      <button type="button" class="btn" id="copier" data-i18n="copy">Copier l’adresse</button>
+      <a class="lien" href="https://linkedin.com/in/mirolagueux" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </section>
+</main>
+
+<!-- ============ PIED DE PAGE (identique sur toutes les pages) ============ -->
+<footer class="pied">
+  <span class="drapeaux"><svg class="flag" viewBox="0 0 48 32" role="img" aria-label="Drapeau du Québec" data-i18n-aria="aria.qc">
           <rect width="48" height="32" fill="#003DA5"/>
           <rect x="21" width="6" height="32" fill="#fff"/><rect y="13" width="48" height="6" fill="#fff"/>
           <use href="#fleur" x="4" y="1" width="13" height="11"/><use href="#fleur" x="31" y="1" width="13" height="11"/>
@@ -164,26 +113,18 @@
           <rect width="9600" height="4800" fill="#D52B1E"/>
           <rect x="2400" width="4800" height="4800" fill="#fff"/>
           <path fill="#D52B1E" d="M4890 4430l-45-863a95 95 0 0 1 111-98l859 151-116-320a65 65 0 0 1 20-73l941-762-212-99a65 65 0 0 1-34-79l186-572-542 115a65 65 0 0 1-73-38l-105-247-423 454a65 65 0 0 1-111-57l204-1052-327 189a65 65 0 0 1-91-27l-332-652-332 652a65 65 0 0 1-91 27l-327-189 204 1052a65 65 0 0 1-111 57l-423-454-105 247a65 65 0 0 1-73 38l-542-115 186 572a65 65 0 0 1-34 79l-212 99 941 762a65 65 0 0 1 20 73l-116 320 859-151a95 95 0 0 1 111 98l-45 863z"/>
-        </svg>
-      </span>
-      <span class="copytext">© <span id="year">2026</span> Miro Lagueux</span>
-    </span>
-    <div class="pager">
-      <button type="button" class="arrow" id="prev" aria-label="Section précédente" data-i18n-aria="aria.prev">←</button>
-      <span class="count"><b id="cur">01</b> / <span id="tot">08</span></span>
-      <span class="bar"><span id="bar"></span></span>
-      <button type="button" class="arrow" id="next" aria-label="Section suivante" data-i18n-aria="aria.next">→</button>
-    </div>
-    <button type="button" class="link" id="legalOpen" data-i18n="legal.link">Confidentialité</button>
-  </footer>
-</div>
-<!-- ============ CONFIDENTIALITÉ (identique sur toutes les pages) ============ -->
+        </svg></span>
+  <span>© <span id="year">2026</span> Miro Lagueux</span>
+  <span data-i18n="foot.note">Aucun formulaire, aucun témoin, aucun outil de suivi sur ce site.</span>
+  <button type="button" class="lien" id="legalOpen" data-i18n="legal.link">Confidentialité</button>
+</footer>
 <dialog id="legal" aria-labelledby="legalTitle">
   <h2 id="legalTitle" data-i18n="legal.title">Confidentialité et mentions légales</h2>
-  <p data-i18n="legal.p1">Ce site ne recueille aucun renseignement personnel. Il n’utilise aucun formulaire, aucun témoin (cookie), aucun outil d’analyse ni traceur tiers, et ne charge aucune police ni aucun script externe.</p>
+  <p data-i18n="legal.p1">Ce site ne recueille aucun renseignement personnel. Il n’utilise aucun formulaire, aucun témoin (cookie), aucun outil d’analyse ni traceur tiers. Ses polices et ses scripts sont hébergés sur le site même.</p>
+  <p data-i18n="legal.p1b">Une exception : la démo Cadenassage est hébergée sur une plateforme de formation externe. Elle se charge seulement si vous la démarrez, et cette plateforme reçoit alors les données techniques usuelles de connexion.</p>
   <p data-i18n="legal.p2">L’hébergeur peut conserver des journaux techniques usuels (comme l’adresse IP et le type de navigateur) à des fins de sécurité et de fonctionnement.</p>
   <p data-i18n="legal.p3">Votre choix de langue est conservé uniquement dans l’adresse de la page. Site publié par Miro Lagueux.</p>
-  <button type="button" class="btn btn-primary" id="legalClose" data-i18n="legal.close">Fermer</button>
+  <button type="button" class="btn" id="legalClose" data-i18n="legal.close">Fermer</button>
 </dialog>
 </body>
 </html>
