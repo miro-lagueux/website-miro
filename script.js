@@ -1,8 +1,8 @@
 /* =========================================================
-   Miro Lagueux — Script unique du site (v24)
-   Pages : index.html, offre.html, demos.html
-   - Le texte FRANÇAIS est dans les fichiers HTML (sauf la mise en
-     situation et les descriptions de démos : objet FR plus bas).
+   Miro Lagueux — Script unique du site (v25)
+   Pages : index.html, offre.html, demos.html, a-propos.html
+   - Le texte FRANÇAIS est dans les fichiers HTML (sauf les
+     descriptions de démos : objet FR plus bas).
    - Le texte ANGLAIS est dans EN ci-dessous (mêmes clés que data-i18n).
    - Aucun témoin, aucun stockage : la langue est gardée dans l'URL.
    ========================================================= */
@@ -21,85 +21,73 @@ const EN = {
   "about.l2": "Languages",
   "about.l3": "Expertise",
   "about.p": "Over the course of our career, we have designed training content focused on lasting behaviour adoption for large corporations, and taken part in more than 100 large-scale LMS implementations. Today, we put that experience to work for your training content: design, writing, integration and measurement of results.",
+  "about.p2": "We have worked with professional orders, small and medium-sized businesses, public services and large corporations, as well as in adult education, CEGEPs, universities, vocational training and corporate services.",
   "about.role2": "Founder, learning technologist and linguist",
   "about.title": "Linguists by training, learning technologists by trade.",
   "about.v1": "Linguistics and professional writing, translation, learning technology",
   "about.v2b": "French and English. Mexican Spanish on request.",
   "about.v3": "Learning design, LMS and SCORM, online and self-paced training, language and linguistics, generative AI, data analysis, training videos, video editing, audio processing, HTML and CSS.",
-  "approach.sub2": "This is our approach in a full engagement to create a learning path. Our other services are available à la carte.",
-  "approach.title2": "Creating content is one thing. Driving behaviour adoption and measuring it is another.",
+  "approach.sub3": "Here is our approach for a complete learning path.",
+  "approach.title3": "Creating content is one thing. Getting people to adopt new behaviours is another.",
+  "apropos.meta.desc": "Ten years of experience in training and learning technology: learning design, linguistics, LMS and SCORM.",
+  "apropos.meta.title": "About — Miro Lagueux",
   "aria.ca": "Flag of Canada",
   "aria.lang": "Language",
   "aria.qc": "Flag of Quebec",
   "contact.p2": "Tell us about your audience, your goals and your timeline. We’ll reply with a written quote within 2 business days.",
   "contact.title": "A training project? <br>Let’s talk.",
-  "copy": "Copy address",
-  "copy.done": "Address copied",
   "demos.meta.desc": "Online training demos: complete lockout module, modular blocks, video tutorial, interactive quiz, job aid and narration.",
   "demos.meta.title": "Demos — Miro Lagueux",
   "dm.blocs.d": "Clean, responsive content blocks assembled to fit your need: a short microlearning piece or a complete training course, on desktop and on mobile.",
-  "dm.blocs.s": "Flexible format",
   "dm.blocs.t": "Custom modular blocks",
   "dm.cadenassage.d": "An animated, narrated scenario, a diagram of the five steps, an activity and a quiz. In French. This module does not replace employer-required training or each machine’s written procedure.",
-  "dm.cadenassage.s": "Complete OHS module",
   "dm.cadenassage.t": "Lockout: 5 steps before you step in",
   "dm.full": "Open full screen",
   "dm.jobaid.d": "A form to fill out on a phone before a task, download as PDF or email to a supervisor.",
-  "dm.jobaid.s": "Support tool on a phone",
   "dm.jobaid.t": "Interactive job aid: PAR 5 in OHS",
-  "dm.lead2": "Each style meets a different need. Compare them right here, then tell us which one suits your audience.",
+  "dm.lead3": "Each style meets a different need. Compare them, then tell us which one suits your audience.",
   "dm.nav": "Choose a demo",
-  "dm.notice.d2": "These demos use fictional situations and give a glimpse of the forms a training activity can take. Yours will start from your content, your audience and your brand. More demos are on the way, and we can show you examples tailored to your need during a free 30-minute call.",
+  "dm.notice.d2": "These demos use fictional situations and give a glimpse of the forms a training activity can take. Yours will start from your content, your audience and your brand. We can also show you examples tailored to your need during a free 30-minute call.",
   "dm.notice.t2": "Your training will be custom-built.",
   "dm.quiz.d": "Varied questions with instant feedback, to validate learning.",
-  "dm.quiz.s": "Assessment",
   "dm.quiz.t": "Interactive quiz",
   "dm.start": "Start the module",
   "dm.start.p": "Three short lessons. Sound recommended.",
   "dm.title2": "Try before you choose.",
   "dm.tutoriel.d": "A clear, polished tutorial that guides users through a task step by step.",
-  "dm.tutoriel.s": "Video",
   "dm.tutoriel.t": "Video tutorial",
   "dm.voix.d": "A natural, fluid and localized voice. Listen to the presentation of our services.",
-  "dm.voix.s": "Speech synthesis",
   "dm.voix.t": "Next-generation AI narration",
   "foot.note": "No forms, no cookies and no tracking on this site.",
-  "g.again": "Make another choice",
-  "g.bad.d": "The machine was stopped, not locked out. Nothing prevented Luc from starting it again.",
-  "g.bad.t": "One second away from an accident.",
-  "g.c1": "I stop the machine and quickly clear the box.",
-  "g.c2": "I ask a co-worker to watch the start button.",
-  "g.c3": "I lock out the machine before touching it.",
-  "g.full": "Take the full module (in French)",
-  "g.ok.d": "You just made a choice, saw its effect and understood why. That is what we put into your training.",
-  "g.ok.t": "Correct. No one can restart the machine without your knowledge.",
-  "g.q": "10:12 a.m., line 3. A box is stuck in the conveyor. What do you do?",
-  "g.replay": "Start over",
-  "g.s2": "You stop the conveyor. Two seconds, that’s all.",
-  "g.s2b": "You stop the conveyor. Your co-worker keeps watch… then gets called away.",
-  "g.s3": "On the other side of the wall, Luc sees the line has stopped. He can’t see you.",
-  "g.s4": "You reach in. So does Luc, for the start button.",
-  "home.cta": "Talk about your project",
-  "home.demos": "Try our demos",
-  "home.lead2": "Anyone can create content in a few clicks. We design turnkey online training content that lastingly changes how people work. And we measure the results.",
+  "home.about": "Learn more about us",
+  "home.d1.d": "Complete learning paths, interactive modules and quizzes, videos, writing and translation. AI saves us time, human judgment guarantees quality.",
+  "home.d1.t": "Design",
+  "home.d2.d": "We upload and test your content in your LMS, then keep it up to date. We also train your staff online.",
+  "home.d2.t": "Integrate",
+  "home.d3.d": "We measure learning and its application at work, then analyze the data to demonstrate the real impact of training.",
+  "home.d3.t": "Measure",
+  "home.demos": "See our demos",
+  "home.do": "From the first outline to results on the job.",
+  "home.exp": "Ten years of experience and more than 100 LMS and training projects.",
+  "home.exp.d": "For professional orders, small and medium-sized businesses, public services and large corporations.",
+  "home.lead3": "We design turnkey online training content that lastingly changes how people work. And we measure the results.",
   "home.meta.desc": "Turnkey online training design for professional orders, organizations and businesses: learning paths, interactive SCORM modules and quizzes, FR-EN writing and translation, integration into your LMS and results measurement.",
   "home.meta.title": "Miro Lagueux — E-learning Content and Online Training Design",
+  "home.offer": "See our services",
   "home.title": "Human-centred training that changes behaviour.",
   "legal.close": "Close",
   "legal.link": "Privacy",
   "legal.p1": "This website does not collect personal information. It uses no forms, no cookies, no analytics and no third-party trackers. Its fonts and scripts are hosted on the site itself.",
-  "legal.p1b": "One exception: the lockout demo is hosted on an external training platform. It loads only if you start it, and that platform then receives standard technical connection data.",
+  "legal.p1b": "The demos are hosted on this site. Some of them, however, load fonts or technical elements from external providers, only when you open them. Those providers then receive standard technical connection data.",
   "legal.p2": "The hosting provider may keep standard technical logs (such as IP address and browser type) for security and operation purposes.",
   "legal.p3": "Your language choice is kept only in the page address. Site published by Miro Lagueux.",
   "legal.title": "Privacy & legal notice",
   "mail.subject": "Quote request",
   "nav.about": "About",
-  "nav.approach": "Approach",
   "nav.contact": "Contact",
   "nav.demos": "Demos",
-  "nav.offer": "Offer",
+  "nav.home": "Home",
   "nav.services": "Services",
-  "nav.work": "Track record",
   "of.a1": "LMS integration and SCORM testing of an existing module",
   "of.a2": "Job aid, quick reference or technical guide",
   "of.a3": "Video or tutorial",
@@ -110,7 +98,7 @@ const EN = {
   "of.a8": "Learning design and technology",
   "of.a9": "Online staff training",
   "of.alc.sub2": "For a one-off need, an update or to support your team on short notice. You only pay for what you need.",
-  "of.alc.title2": "Need a quick hand? One rate, whatever the service.",
+  "of.alc.title3": "À la carte, one single rate",
   "of.c1.d": "No payment upfront. Completed work is invoiced monthly. For larger projects, payment milestones are agreed in the quote. Prices in Canadian dollars.",
   "of.c1.t": "Payment",
   "of.c2.d": "Timelines are indicative and confirmed in the quote. Once the project is under way, we deliver as quickly as possible.",
@@ -140,7 +128,7 @@ const EN = {
   "of.o6.d": "Go-live and testing in your LMS, then results measurement depending on the package.",
   "of.o6.t": "Delivery and integration",
   "of.ord.sub": "Do you offer mandatory continuing education? We turn your trainers’ expertise into clear, assessed online activities that are easy to update.",
-  "of.ord.title2": "Professional orders: continuing education for your members.",
+  "of.ord.title3": "Are you a professional order?",
   "of.ord1.d": "Objectives, duration and assessment designed around your criteria for recognizing continuing education hours.",
   "of.ord1.t": "Built for your requirements",
   "of.ord2.d": "Knowledge check quizzes and completion tracking, ready to feed the certificate issued by your platform.",
@@ -180,17 +168,16 @@ const EN = {
   "of.p3.i7": "Results analysis report",
   "of.p3.t": "Behaviour change",
   "of.plans.sub": "Every project is unique. The price is set in a free written quote, based on complexity and volume.",
-  "of.plans.title2": "Three packages for complete projects.",
-  "of.proc.sub2": "For custom modules and learning paths, you approve the macro design, then the micro design. Production starts after that.",
-  "of.proc.title2": "Nothing is produced until you approve it.",
+  "of.plans.title3": "Three packages for complete projects",
+  "of.proc.sub": "For custom modules and learning paths, nothing is produced until you have approved the macro design, then the micro design.",
+  "of.proc.title3": "How it works",
   "of.rate.n": "$75",
   "of.rate.u": "per hour",
-  "of.style.title": "You choose the style of your training.",
-  "of.terms.eyebrow": "Terms",
+  "of.terms.title3": "Practical questions",
   "of.title": "From on-demand help to complete projects.",
   "of.tools.d": "Each style has its strengths: clean microlearning, interactive scenarios, simulations or quizzes. We use many SCORM content authoring tools depending on the need, along with AI, audio processing, graphic design and video editing tools. We choose the ones that suit your audience and your LMS.",
-  "of.tools.link": "Compare styles on the Demos page",
-  "of.tools.t": "The right tools for the right need",
+  "of.tools.link2": "All services and rates",
+  "of.tools.t2": "Training style",
   "of.valid": "Rates in effect at the time of viewing. Final quote provided in writing.",
   "of.voice.d": "Narration is produced with the latest speech synthesis models: natural, expressive and highly realistic, in French and English.",
   "of.voice.d2": "Prefer a real voice? We also work with professional narrators, in French and English. Rates on request.",
@@ -221,20 +208,14 @@ const EN = {
   "sc.stop": "STOP!",
   "sc.zone1": "DANGER",
   "sc.zone2": "ZONE",
-  "services.sub": "From needs analysis to going live in your LMS, we take your project from start to finish.",
-  "services.title": "What we deliver, turnkey.",
-  "skip": "Skip to content",
-  "sv1": "Design",
-  "sv2": "Produce",
-  "sv3": "Deploy",
-  "sv4": "Measure",
-  "work.p": "Ten years of experience and more than 100 LMS and training projects, for professional orders, small and medium-sized businesses, public services and large corporations. From adult education to vocational training, from CEGEP to university, all the way to corporate services."
+  "services.title2": "What we do",
+  "skip": "Skip to content"
 };
 
 /* =========================================================
    Langue (français par défaut, ?lang=en pour l'anglais)
    ========================================================= */
-const page = document.body.dataset.page;            // "home", "offre" ou "demos"
+const page = document.body.dataset.page;            // "home", "offre", "demos" ou "apropos"
 const html = document.documentElement;
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -242,18 +223,6 @@ const metaDesc = $('meta[name="description"]');
 
 const FR = {
   "mail.subject": "Demande d’estimation",
-  "copy.done": "Adresse copiée",
-  /* Mise en situation de l'accueil */
-  "g.s2": "Vous arrêtez le convoyeur. Deux secondes, pas plus.",
-  "g.s2b": "Vous arrêtez le convoyeur. Votre collègue surveille… puis on l’appelle ailleurs.",
-  "g.s3": "De l’autre côté du mur, Luc voit la ligne arrêtée. Il ne vous voit pas.",
-  "g.s4": "Vous avancez la main. Luc aussi, vers le bouton de départ.",
-  "g.bad.t": "Il s’en est fallu d’une seconde.",
-  "g.bad.d": "La machine était arrêtée, pas cadenassée. Rien n’empêchait Luc de la redémarrer.",
-  "g.again": "Faire un autre choix",
-  "g.ok.t": "Exact. Personne ne peut redémarrer la machine à votre insu.",
-  "g.ok.d": "Vous venez de faire un choix, d’en voir l’effet et de comprendre pourquoi. C’est ce que nous mettons dans vos formations.",
-  "g.full": "Faire la formation complète",
   "g.replay": "Recommencer",
   /* Descriptions affichées au-dessus de la démo choisie */
   "dm.cadenassage.d": "Une mise en situation animée et narrée, un schéma des cinq étapes, une activité et un quiz. Ce module ne remplace ni la formation exigée par l’employeur ni la procédure écrite de chaque machine.",
@@ -307,52 +276,17 @@ $("#legalOpen").addEventListener("click", () => legal.showModal());
 $("#legalClose").addEventListener("click", () => legal.close());
 legal.addEventListener("click", e => { if (e.target === legal) legal.close(); });
 $("#year").textContent = new Date().getFullYear();
-$("#printBtn")?.addEventListener("click", () => window.print());
-$("#copier").addEventListener("click", async e => {
-  const b = e.currentTarget;
-  try { await navigator.clipboard.writeText("info@mirolagueux.com"); b.textContent = T("copy.done"); }
-  catch { location.href = "mailto:info@mirolagueux.com"; }
-  setTimeout(() => { b.textContent = T("copy"); }, 2200);
-});
-
+$("#printBtn")?.addEventListener("click", () => { $$("details").forEach(d => { d.open = true; }); window.print(); });
 /* =========================================================
-   Accueil : mise en situation jouable
+   Accueil : le tracé du parcours se dessine quand on y arrive
    ========================================================= */
 if (page === "home") {
-  const scene = $("#scene"), jeu = $("#jeu"), depart = jeu.innerHTML;
-  let minuterie, etat = "depart";
-  const etape = n => { scene.className = "champ champ-scene scene s" + n; };
-  const attendre = ms => new Promise(r => { minuterie = setTimeout(r, ms); });
-  const bouton = (k, f) => { const b = document.createElement("button"); b.type = "button"; b.className = "btn"; b.textContent = T(k); b.onclick = f; return b; };
-
-  function debut(focus) {
-    clearTimeout(minuterie); etat = "depart"; etape(1);
-    jeu.innerHTML = depart;
-    $$("[data-i18n]", jeu).forEach(el => { el.innerHTML = T(el.dataset.i18n); });
-    $$("[data-choix]", jeu).forEach(b => b.addEventListener("click", () => jouer(b.dataset.choix)));
-    if (focus) $("h2", jeu).focus({ preventScroll: true });
-  }
-  const dire = k => { jeu.innerHTML = "<h2></h2>"; $("h2", jeu).textContent = T(k); };
-  function fin(k, boutons) {
-    jeu.innerHTML = '<h2 tabindex="-1"></h2><p></p><div class="actions"></div>';
-    $("h2", jeu).textContent = T(k + ".t"); $("p", jeu).textContent = T(k + ".d");
-    $(".actions", jeu).append(...boutons);
-    $("h2", jeu).focus({ preventScroll: true });
-  }
-  async function jouer(choix) {
-    etat = "joue";
-    if (choix === "cadenas") {
-      etape(7);
-      const a = document.createElement("a"); a.className = "btn"; a.textContent = T("g.full"); a.href = withLang("demos.html#cadenassage");
-      const r = bouton("g.replay", () => debut(true)); r.className = "lien";
-      return fin("g.ok", [a, r]);
-    }
-    etape(2); dire(choix === "collegue" ? "g.s2b" : "g.s2"); await attendre(3200);
-    etape(3); dire("g.s3"); await attendre(3600);
-    etape(4); dire("g.s4"); await attendre(3000);
-    etape(5); fin("g.bad", [bouton("g.again", () => debut(true))]);
-  }
-  onLang = () => debut(false);
+  /* Anciennes ancres de l'accueil, devenues des pages */
+  const ancien = { "#services": "offre.html", "#work": "a-propos.html", "#about": "a-propos.html" }[location.hash];
+  if (ancien) location.replace(ancien + location.search);
+  const trajet = $(".trajet");
+  trajet.classList.add("attente");
+  new IntersectionObserver((e, o) => { if (e[0].isIntersecting) { trajet.classList.remove("attente"); o.disconnect(); } }, { threshold: .45 }).observe(trajet);
 }
 
 /* =========================================================
@@ -379,17 +313,17 @@ if (page === "demos") {
     else if (type === "video" || type === "audio") { el = document.createElement(type); el.controls = true; el.preload = "metadata"; el.src = src; el.setAttribute("aria-label", titre.textContent); }
     else el = cadre(src, titre.textContent);
     ecran.replaceChildren(el);
-    if (defiler) $(".scene-demo").scrollIntoView({ block: innerWidth > 900 ? "nearest" : "start" });
+    if (defiler) $(".scene-demo").scrollIntoView({ block: innerWidth > 860 ? "nearest" : "start" });
   }
   liens.forEach(a => a.addEventListener("click", e => {
     if (e.metaKey || e.ctrlKey || e.shiftKey) return;
     e.preventDefault(); history.replaceState(null, "", "#" + a.dataset.demo); choisir(a, true);
   }));
-  /* La formation est chargée seulement au clic : rien d'externe avant */
+  /* La formation est chargée seulement au clic */
   $("#demarrer").addEventListener("click", () => { const f = cadre(actif.getAttribute("href"), titre.textContent); ecran.replaceChildren(f); f.focus(); });
   const voulu = liens.find(l => "#" + l.dataset.demo === location.hash);
   choisir(voulu || liens[0], false);
-  if (voulu) requestAnimationFrame(() => $(".essai").scrollIntoView());
+  if (voulu) requestAnimationFrame(() => $(".demos").scrollIntoView());
   onLang = textes;
 }
 
