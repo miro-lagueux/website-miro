@@ -38,7 +38,7 @@ const EN = {
   "contact.title": "A training project? <br>Let’s talk.",
   "demos.meta.desc": "Online training demos: animated lockout training, video tutorial, interactive quiz, job aid and narration.",
   "demos.meta.title": "Demos — Miro Lagueux",
-  "dm.cadenassage.d": "An animated, narrated scenario, a diagram of the five lockout steps, an activity and a quiz. In French. This module does not replace employer-required training or each machine’s written procedure.",
+  "dm.cadenassage.d": "An animated, narrated scenario, a diagram of the five lockout steps, an activity and a quiz. This module does not replace employer-required training or each machine’s written procedure.",
   "dm.cadenassage.t": "Animated training",
   "dm.full": "Open full screen",
   "dm.jobaid.d": "A form to fill out on a phone before a task, download as PDF or email to a supervisor.",
@@ -294,6 +294,7 @@ if (page === "demos") {
   const liens = $$(".choix-demo a");
   let actif = liens[0];
   const cadre = (src, t) => { const f = document.createElement("iframe"); f.src = src; f.title = t; f.allow = "autoplay; fullscreen"; return f; };
+  const lien = a => (html.lang === "en" && a.dataset.en) || a.getAttribute("href");
   const textes = () => {
     titre.textContent = $("b", actif).textContent;
     desc.textContent = T("dm." + actif.dataset.demo + ".d");
@@ -302,7 +303,7 @@ if (page === "demos") {
     actif = a;
     liens.forEach(l => l === a ? l.setAttribute("aria-current", "true") : l.removeAttribute("aria-current"));
     textes();
-    const src = a.getAttribute("href"), type = a.dataset.type;
+    const src = lien(a), type = a.dataset.type;
     plein.href = src;
     ecran.className = "ecran" + (type === "telephone" || type === "audio" ? " " + type : "");
     let el;
@@ -317,11 +318,12 @@ if (page === "demos") {
     e.preventDefault(); history.replaceState(null, "", "#" + a.dataset.demo); choisir(a, true);
   }));
   /* La formation est chargée seulement au clic */
-  $("#demarrer").addEventListener("click", () => { const f = cadre(actif.getAttribute("href"), titre.textContent); ecran.replaceChildren(f); f.focus(); });
+  $("#demarrer").addEventListener("click", () => { const f = cadre(lien(actif), titre.textContent); ecran.replaceChildren(f); f.focus(); });
   const voulu = liens.find(l => "#" + l.dataset.demo === location.hash);
   choisir(voulu || liens[0], false);
   if (voulu) requestAnimationFrame(() => $(".demos").scrollIntoView());
-  onLang = textes;
+  /* La formation animée existe dans les deux langues : on recharge la bonne version */
+  onLang = () => { if (actif.dataset.en) choisir(actif, false); else textes(); };
 }
 
 setLang(new URLSearchParams(location.search).get("lang") === "en" ? "en" : "fr", false);
