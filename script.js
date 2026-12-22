@@ -74,7 +74,7 @@ const EN = {
   "home.meta.desc": "Turnkey online training design for professional orders, organizations and businesses: learning paths, interactive SCORM modules and quizzes, FR-EN writing and translation, integration into your LMS and results measurement.",
   "home.meta.title": "Miro Lagueux — E-learning Content and Online Training Design",
   "home.offer": "See our services",
-  "home.title": "Human-centred training that changes behaviour.",
+  "home.title": "<span style=\"white-space:nowrap\">Human-centred</span> training that changes behaviour.",
   "legal.close": "Close",
   "legal.link": "Privacy",
   "legal.p1": "This website does not collect personal information. It uses no forms, no cookies, no analytics and no third-party trackers. Its fonts and scripts are hosted on the site itself.",

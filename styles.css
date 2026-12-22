@@ -42,13 +42,14 @@ h3 { font-size: 1.2rem; line-height: 1.3; letter-spacing: -.01em; }
 .menu-btn { display: none; min-height: 44px; font-weight: 600; color: var(--nuit); }
 
 /* ---------- Accueil ---------- */
-.hero { position: relative; padding: clamp(40px, 7vw, 100px) var(--marge) 0; min-height: min(calc(100svh - var(--entete)), 780px); overflow: hidden; }
-.hero-texte { position: relative; z-index: 1; max-width: 690px; }
-.hero h1 { max-width: 11.5em; } .hero .intro { max-width: 46ch; }
-.ruban { position: absolute; inset: 0; width: 100%; height: 100%; }
+.hero { position: relative; padding: clamp(40px, 7vw, 100px) var(--marge) 0; min-height: clamp(660px, calc(100svh - var(--entete)), 780px); }
+.hero-texte { position: relative; z-index: 1; max-width: min(620px, 53vw); }
+.hero h1 { max-width: 8.4em; } .hero .intro { max-width: 46ch; }
+.ruban { position: absolute; right: 0; top: max(0px, calc(100% - 52.8vw - 8px)); width: 100%; height: auto; aspect-ratio: 1440 / 760; pointer-events: none; max-width: 1920px; }
 .ruban path { fill: none; stroke-width: 38; stroke-linecap: round; stroke-dasharray: 1; animation: trace 1.5s cubic-bezier(.5, 0, .6, 1) backwards; }
 .ruban .b { animation: trace 1s cubic-bezier(.2, .6, .3, 1) 1.45s backwards; } .ruban .halo { stroke: #fff; stroke-width: 60; stroke-linecap: butt; }
 @keyframes trace { from { stroke-dashoffset: 1; visibility: hidden; } 1% { visibility: visible; } to { stroke-dashoffset: 0; } }
+@media (min-width: 1480px) { .hero { min-height: min(53vw, 1020px); } }
 .trois { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px clamp(32px, 5vw, 72px); margin: clamp(36px, 4vw, 56px) 0 32px; }
 .trois h3 { font-size: 1.45rem; margin-bottom: 10px; color: var(--bleu); letter-spacing: -.02em; }
 .parcours { background: linear-gradient(#fff, var(--brume) 22%, var(--brume) 78%, #fff); }
@@ -115,7 +116,7 @@ details p { padding: 0 40px 22px 0; max-width: 72ch; }
   .menu-btn { display: block; } .top { gap: 14px; } .marque img { width: 40px; height: 40px; }
   .nav { display: none; position: absolute; top: var(--entete); left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0; background: #fff; padding: 8px 24px 28px; border-radius: 0 0 28px 28px; box-shadow: 0 24px 40px rgba(11, 31, 71, .12); }
   .top.ouvert .nav { display: flex; } .nav a { font-size: 1.25rem; padding: 13px 0; } .nav .btn { margin-top: 12px; min-height: 52px; }
-  .hero { padding-bottom: 0; min-height: 0; } .ruban { position: static; height: 270px; margin: 8px calc(var(--marge) * -1) 0; width: 100vw; max-width: none; }
+  .hero { padding-bottom: 0; min-height: 0; } .hero-texte { max-width: none; } .ruban { position: static; aspect-ratio: auto; height: 270px; margin: 8px calc(var(--marge) * -1) 0; width: 100vw; max-width: none; }
   .trois, .liste-services, .alacarte, .deux, .experience, .forfaits { grid-template-columns: 1fr; }
   .forfait, .forfait:first-child, .forfait:last-child { padding: 0; border: 0; }
   .etapes { grid-template-columns: 1fr 1fr; }
