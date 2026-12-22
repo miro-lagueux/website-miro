@@ -1,5 +1,5 @@
 /* =========================================================
-   Miro Lagueux — Script unique du site (v23)
+   Miro Lagueux — Script unique du site (v24)
    Pages : index.html, offre.html, demos.html
    - Le texte FRANÇAIS est dans les fichiers HTML (sauf la mise en
      situation et les descriptions de démos : objet FR plus bas).
