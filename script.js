@@ -68,7 +68,7 @@ const EN = {
   "home.do": "From the first outline to results on the job.",
   "home.exp": "Ten years of experience and more than 100 LMS and training projects.",
   "home.exp.d": "For professional orders, small and medium-sized businesses, public services and large corporations.",
-  "home.lead3": "We design turnkey online training content that lastingly changes how people work. And we measure the results.",
+  "home.lead3": "We design turnkey online training content that lastingly changes how people work, with measured results to back it up.",
   "home.meta.desc": "Turnkey online training design for professional orders, organizations and businesses: learning paths, interactive SCORM modules and quizzes, FR-EN writing and translation, integration into your LMS and results measurement.",
   "home.meta.title": "Miro Lagueux — E-learning Content and Online Training Design",
   "home.offer": "See our services",
