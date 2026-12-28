@@ -7,6 +7,9 @@
   <meta name="description" content="Essayez nos exemples de formation en ligne : formation animée sur le cadenassage, tutoriel vidéo, quiz interactif, job aid en SST et narration IA.">
   <meta name="theme-color" content="#ffffff">
   <link rel="canonical" href="https://mirolagueux.com/demos">
+  <link rel="alternate" hreflang="fr" href="https://mirolagueux.com/demos">
+  <link rel="alternate" hreflang="en" href="https://mirolagueux.com/en/demos">
+  <link rel="alternate" hreflang="x-default" href="https://mirolagueux.com/demos">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Exemples de formation en ligne à essayer | Miro Lagueux">
   <meta property="og:description" content="Essayez nos démos de formation en ligne.">
@@ -14,74 +17,75 @@
   <meta property="og:url" content="https://mirolagueux.com/demos">
   <meta property="og:site_name" content="Miro Lagueux">
   <meta property="og:locale" content="fr_CA">
+  <meta property="og:locale:alternate" content="en_CA">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="preload" href="fonts/mona-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=28">
-  <script src="script.js?v=30" defer></script>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/fonts/mona-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=29">
+  <script src="/script.js?v=31" defer></script>
 </head>
 <body data-page="demos">
-<a class="saut" href="#contenu" data-i18n="skip">Aller au contenu</a>
+<a class="saut" href="#contenu">Aller au contenu</a>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="fleur" viewBox="0 0 20 20"><path fill="#fff" d="M10 1c2.2 3 2.6 6.2 0 9.6C7.4 7.2 7.8 4 10 1zM9.2 10.4C6.3 11.6 3 10.2 3 7.2c0-2.1 2.2-2.9 3.3-1.4-1 .1-1.6 1-1.1 2 .8 1.5 2.6 1.6 4 1zM10.8 10.4c2.9 1.2 6.2-.2 6.2-3.2 0-2.1-2.2-2.9-3.3-1.4 1 .1 1.6 1 1.1 2-.8 1.5-2.6 1.6-4 1zM5.8 10.6h8.4v1.7H5.8zM8.6 12.6h2.8l.9 4.4-2.3-1.6-2.3 1.6z"/></symbol></defs></svg>
 
 <!-- ============ EN-TÊTE (identique sur toutes les pages) ============ -->
 <header class="top">
-  <a class="marque" href="/" data-keep-lang><img src="miro-petit.jpg" alt="" width="44" height="44">Miro Lagueux</a>
+  <a class="marque" href="/"><img src="/miro-petit.jpg" alt="" width="44" height="44">Miro Lagueux</a>
   <nav class="nav" id="nav">
-    <a href="/" data-keep-lang data-i18n="nav.home">Accueil</a>
-    <a href="/offre" data-keep-lang data-i18n="nav.services">Services</a>
-    <a href="/demos" data-keep-lang aria-current="page" data-i18n="nav.demos">Démos</a>
-    <a href="/a-propos" data-keep-lang data-i18n="nav.about">À propos</a>
-    <a class="btn" href="#contact" data-i18n="nav.contact">Contact</a>
+    <a href="/">Accueil</a>
+    <a href="/offre">Services</a>
+    <a href="/demos" aria-current="page">Démos</a>
+    <a href="/a-propos">À propos</a>
+    <a class="btn" href="#contact">Contact</a>
   </nav>
-  <div class="lang" role="group" aria-label="Langue" data-i18n-aria="aria.lang">
-    <button type="button" data-lang="fr" aria-pressed="true">FR</button>
-    <button type="button" data-lang="en" aria-pressed="false">EN</button>
+  <div class="lang" role="group" aria-label="Langue">
+    <a href="/demos" lang="fr" hreflang="fr" aria-current="true">FR</a>
+    <a href="/en/demos" lang="en" hreflang="en">EN</a>
   </div>
   <button class="menu-btn" type="button" aria-controls="nav" aria-expanded="false">Menu</button>
 </header>
 
 <main id="contenu">
 <section class="ouverture">
-    <h1 data-i18n="dm.title2">Essayez avant de choisir.</h1>
-    <p class="intro" data-i18n="dm.lead3">Chaque style répond à un besoin différent. Comparez-les, puis dites-nous celui qui convient à votre public.</p>
+    <h1>Essayez avant de choisir.</h1>
+    <p class="intro">Chaque style répond à un besoin différent. Comparez-les, puis dites-nous celui qui convient à votre public.</p>
   </section>
 
   <section class="demos" aria-label="Démos">
-    <nav aria-label="Choix de la démo" data-i18n-aria="dm.nav" class="choix-demo"><ul>
-        <li><a href="exemples/cadenassage/index.html" data-demo="cadenassage" data-en="exemples/lockout/index.html" data-type="affiche"><b data-i18n="dm.cadenassage.t">Formation animée</b></a></li>
-        <li><a href="exemples/tutoriel/tutoriel.mp4" data-demo="tutoriel" data-type="video"><b data-i18n="dm.tutoriel.t">Tutoriel vidéo</b></a></li>
-        <li><a href="exemples/quiz-interactif/index.html" data-demo="quiz" data-type="cadre"><b data-i18n="dm.quiz.t">Quiz interactif</b></a></li>
-        <li><a href="exemples/job-aid-par5/index.html" data-demo="jobaid" data-type="telephone"><b data-i18n="dm.jobaid.t">Job aid interactif : PAR 5 en SST</b></a></li>
-        <li><a href="exemples/demo-voix/demo-voix.mp3" data-demo="voix" data-type="audio"><b data-i18n="dm.voix.t">Narration IA nouvelle génération</b></a></li>
+    <nav aria-label="Choix de la démo" class="choix-demo"><ul>
+        <li><a href="/exemples/cadenassage/index.html" data-demo="cadenassage" data-desc="Une mise en situation animée et narrée, un schéma des cinq étapes du cadenassage, une activité et un quiz. Ce module ne remplace ni la formation exigée par l’employeur ni la procédure écrite de chaque machine." data-type="affiche"><b>Formation animée</b></a></li>
+        <li><a href="/exemples/tutoriel/tutoriel.mp4" data-demo="tutoriel" data-desc="Un tutoriel clair et soigné, qui guide l’utilisateur pas à pas dans une tâche." data-type="video"><b>Tutoriel vidéo</b></a></li>
+        <li><a href="/exemples/quiz-interactif/index.html" data-demo="quiz" data-desc="Des questions variées avec rétroaction immédiate, pour valider les acquis." data-type="cadre"><b>Quiz interactif</b></a></li>
+        <li><a href="/exemples/job-aid-par5/index.html" data-demo="jobaid" data-desc="Une fiche à remplir sur cellulaire avant une tâche, à télécharger en PDF ou à envoyer à son supérieur par courriel." data-type="telephone"><b>Job aid interactif : PAR 5 en SST</b></a></li>
+        <li><a href="/exemples/demo-voix/demo-voix.mp3" data-demo="voix" data-desc="Une voix naturelle, fluide et localisée. Écoutez la présentation de nos services." data-type="audio"><b>Narration IA nouvelle génération</b></a></li>
     </ul></nav>
     <div class="scene-demo">
       <div class="barre">
         <div><h2 id="demo-titre">Formation animée</h2><p id="demo-desc">Une mise en situation animée et narrée, un schéma des cinq étapes du cadenassage, une activité et un quiz. Ce module ne remplace ni la formation exigée par l’employeur ni la procédure écrite de chaque machine.</p></div>
-        <a class="lien" id="demo-plein" href="exemples/cadenassage/index.html" target="_blank" rel="noopener" data-i18n="dm.full">Ouvrir en plein écran</a>
+        <a class="lien" id="demo-plein" href="/exemples/cadenassage/index.html" target="_blank" rel="noopener">Ouvrir en plein écran</a>
       </div>
       <div class="ecran" id="ecran">
-        <div class="affiche" id="affiche"><svg preserveAspectRatio="xMidYMid slice" viewBox="0 45 800 450" role="img" aria-label="Mise en situation : une boîte est coincée dans un convoyeur" data-i18n-aria="sc.aria"><path d="M-800-600h2400v1700H-800z" fill="#FCFDFD"/><path d="M-800 399H26M774 399H1600" stroke="#1C2230" stroke-width="2.6"/><path d="M562-600V42M584-600V42M594-600V34" stroke="#1C2230" stroke-width="2.6"/><image href="demo-cadenassage.webp" width="800" height="450"/></svg>
-          <div class="depart"><span data-i18n="dm.start.p">Trois courtes leçons. Le son est conseillé.</span><button type="button" class="btn" id="demarrer" data-i18n="dm.start">Démarrer la formation</button></div>
+        <div class="affiche" id="affiche"><svg preserveAspectRatio="xMidYMid slice" viewBox="0 45 800 450" role="img" aria-label="Mise en situation : une boîte est coincée dans un convoyeur"><path d="M-800-600h2400v1700H-800z" fill="#FCFDFD"/><path d="M-800 399H26M774 399H1600" stroke="#1C2230" stroke-width="2.6"/><path d="M562-600V42M584-600V42M594-600V34" stroke="#1C2230" stroke-width="2.6"/><image href="/demo-cadenassage.webp" width="800" height="450"/></svg>
+          <div class="depart"><span>Trois courtes leçons. Le son est conseillé.</span><button type="button" class="btn" id="demarrer">Démarrer la formation</button></div>
         </div>
       </div>
     </div>
   </section>
 
   <section class="section deux" aria-labelledby="t-notice">
-    <h2 id="t-notice" data-i18n="dm.notice.t2">Vos formations seront bâties sur mesure.</h2>
-    <p data-i18n="dm.notice.d2">Ces démos utilisent des situations fictives et donnent un aperçu des formes que peut prendre une activité de formation. Les vôtres partiront de votre contenu, de votre public et de votre image. Nous pouvons aussi vous présenter des exemples adaptés à votre besoin lors d’un appel de 30 minutes, sans frais.</p>
+    <h2 id="t-notice">Vos formations seront bâties sur mesure.</h2>
+    <p>Ces démos utilisent des situations fictives et donnent un aperçu des formes que peut prendre une activité de formation. Les vôtres partiront de votre contenu, de votre public et de votre image. Nous pouvons aussi vous présenter des exemples adaptés à votre besoin lors d’un appel de 30 minutes, sans frais.</p>
   </section>
 
   <!-- ============ CONTACT (identique sur toutes les pages) ============ -->
   <section class="contact" id="contact" aria-labelledby="t-contact">
-    <h2 id="t-contact" data-i18n="contact.title">Un projet de formation? <br>Parlons-en.</h2>
-    <p class="intro" data-i18n="contact.p2">Parlez-nous de votre public, de vos objectifs et de votre échéancier. Nous vous répondons avec une estimation écrite sous 2 jours ouvrables.</p>
+    <h2 id="t-contact">Un projet de formation? <br>Parlons-en.</h2>
+    <p class="intro">Parlez-nous de votre public, de vos objectifs et de votre échéancier. Nous vous répondons avec une estimation écrite sous 2 jours ouvrables.</p>
     <div class="actions">
-      <a class="btn" href="mailto:info@mirolagueux.com?subject=Demande%20d%E2%80%99estimation" data-i18n-mail>info@mirolagueux.com</a>
+      <a class="btn" href="mailto:info@mirolagueux.com?subject=Demande%20d%E2%80%99estimation">info@mirolagueux.com</a>
       <a class="lien" href="https://linkedin.com/in/mirolagueux" target="_blank" rel="noopener">LinkedIn</a>
     </div>
   </section>
@@ -89,28 +93,28 @@
 
 <!-- ============ PIED DE PAGE (identique sur toutes les pages) ============ -->
 <footer class="pied">
-  <span class="drapeaux"><svg class="flag" viewBox="0 0 48 32" role="img" aria-label="Drapeau du Québec" data-i18n-aria="aria.qc">
+  <span class="drapeaux"><svg class="flag" viewBox="0 0 48 32" role="img" aria-label="Drapeau du Québec">
           <rect width="48" height="32" fill="#003DA5"/>
           <rect x="21" width="6" height="32" fill="#fff"/><rect y="13" width="48" height="6" fill="#fff"/>
           <use href="#fleur" x="4" y="1" width="13" height="11"/><use href="#fleur" x="31" y="1" width="13" height="11"/>
           <use href="#fleur" x="4" y="20" width="13" height="11"/><use href="#fleur" x="31" y="20" width="13" height="11"/>
         </svg>
-        <svg class="flag" viewBox="0 0 9600 4800" role="img" aria-label="Drapeau du Canada" data-i18n-aria="aria.ca">
+        <svg class="flag" viewBox="0 0 9600 4800" role="img" aria-label="Drapeau du Canada">
           <rect width="9600" height="4800" fill="#D52B1E"/>
           <rect x="2400" width="4800" height="4800" fill="#fff"/>
           <path fill="#D52B1E" d="M4890 4430l-45-863a95 95 0 0 1 111-98l859 151-116-320a65 65 0 0 1 20-73l941-762-212-99a65 65 0 0 1-34-79l186-572-542 115a65 65 0 0 1-73-38l-105-247-423 454a65 65 0 0 1-111-57l204-1052-327 189a65 65 0 0 1-91-27l-332-652-332 652a65 65 0 0 1-91 27l-327-189 204 1052a65 65 0 0 1-111 57l-423-454-105 247a65 65 0 0 1-73 38l-542-115 186 572a65 65 0 0 1-34 79l-212 99 941 762a65 65 0 0 1 20 73l-116 320 859-151a95 95 0 0 1 111 98l-45 863z"/>
         </svg></span>
   <span>© <span id="year">2026</span> Miro Lagueux</span>
-  <span data-i18n="foot.note">Aucun formulaire, aucun témoin, aucun outil de suivi sur ce site.</span>
-  <button type="button" class="lien" id="legalOpen" data-i18n="legal.link">Confidentialité</button>
+  <span>Aucun formulaire, aucun témoin, aucun outil de suivi sur ce site.</span>
+  <button type="button" class="lien" id="legalOpen">Confidentialité</button>
 </footer>
 <dialog id="legal" aria-labelledby="legalTitle">
-  <h2 id="legalTitle" data-i18n="legal.title">Confidentialité et mentions légales</h2>
-  <p data-i18n="legal.p1">Ce site ne recueille aucun renseignement personnel. Il n’utilise aucun formulaire, aucun témoin (cookie), aucun outil d’analyse ni traceur tiers. Ses polices et ses scripts sont hébergés sur le site même.</p>
-  <p data-i18n="legal.p1b">Les démos sont hébergées sur ce site. Certaines chargent toutefois des polices ou des éléments techniques de fournisseurs externes, seulement quand vous les ouvrez. Ces fournisseurs reçoivent alors les données techniques usuelles de connexion.</p>
-  <p data-i18n="legal.p2">L’hébergeur peut conserver des journaux techniques usuels (comme l’adresse IP et le type de navigateur) à des fins de sécurité et de fonctionnement.</p>
-  <p data-i18n="legal.p3">Votre choix de langue est conservé uniquement dans l’adresse de la page. Site publié par Miro Lagueux.</p>
-  <button type="button" class="btn" id="legalClose" data-i18n="legal.close">Fermer</button>
+  <h2 id="legalTitle">Confidentialité et mentions légales</h2>
+  <p>Ce site ne recueille aucun renseignement personnel. Il n’utilise aucun formulaire, aucun témoin (cookie), aucun outil d’analyse ni traceur tiers. Ses polices et ses scripts sont hébergés sur le site même.</p>
+  <p>Les démos sont hébergées sur ce site. Certaines chargent toutefois des polices ou des éléments techniques de fournisseurs externes, seulement quand vous les ouvrez. Ces fournisseurs reçoivent alors les données techniques usuelles de connexion.</p>
+  <p>L’hébergeur peut conserver des journaux techniques usuels (comme l’adresse IP et le type de navigateur) à des fins de sécurité et de fonctionnement.</p>
+  <p>Votre choix de langue est conservé uniquement dans l’adresse de la page. Site publié par Miro Lagueux.</p>
+  <button type="button" class="btn" id="legalClose">Fermer</button>
 </dialog>
 </body>
 </html>

@@ -1,6 +1,0 @@
-{
-  // Publication par Cloudflare : le site est servi tel quel depuis la racine du dépôt.
-  "name": "website-miro",
-  "compatibility_date": "2026-12-01",
-  "assets": { "directory": "." }
-}

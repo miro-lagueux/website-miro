@@ -1,7 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://mirolagueux.com/</loc></url>
-  <url><loc>https://mirolagueux.com/offre</loc></url>
-  <url><loc>https://mirolagueux.com/demos</loc></url>
-  <url><loc>https://mirolagueux.com/a-propos</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://mirolagueux.com/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mirolagueux.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mirolagueux.com/en/"/>
+  </url>
+  <url>
+    <loc>https://mirolagueux.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mirolagueux.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mirolagueux.com/en/"/>
+  </url>
+  <url>
+    <loc>https://mirolagueux.com/offre</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mirolagueux.com/offre"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mirolagueux.com/en/services"/>
+  </url>
+  <url>
+    <loc>https://mirolagueux.com/en/services</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mirolagueux.com/offre"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mirolagueux.com/en/services"/>
+  </url>
+  <url>
+    <loc>https://mirolagueux.com/demos</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mirolagueux.com/demos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mirolagueux.com/en/demos"/>
+  </url>
+  <url>
+    <loc>https://mirolagueux.com/en/demos</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mirolagueux.com/demos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mirolagueux.com/en/demos"/>
+  </url>
+  <url>
+    <loc>https://mirolagueux.com/a-propos</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mirolagueux.com/a-propos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mirolagueux.com/en/about"/>
+  </url>
+  <url>
+    <loc>https://mirolagueux.com/en/about</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mirolagueux.com/a-propos"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mirolagueux.com/en/about"/>
+  </url>
 </urlset>
