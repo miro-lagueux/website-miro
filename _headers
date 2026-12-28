@@ -1,0 +1,3 @@
+# Les démos s'ouvrent depuis la page Démos; elles ne doivent pas sortir seules dans Google.
+/exemples/*
+  X-Robots-Tag: noindex
