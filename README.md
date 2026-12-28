@@ -10,3 +10,4 @@ Site mirolagueux.com : HTML, CSS et JavaScript sans compilation. Un envoi sur `m
 - Après un changement à `styles.css` ou `script.js`, augmenter le `?v=` dans toutes les pages.
 - Référencement : `robots.txt`, `sitemap.xml` (ajouter chaque nouvelle page) et `_headers` (garde `exemples/` hors des moteurs de recherche). Titres, descriptions et données structurées (`ld+json`) sont dans chaque page HTML. Chaque page pointe vers sa version dans l'autre langue (`hreflang`), aussi dans `sitemap.xml`.
 - Les liens internes sont sans `.html` (`/offre`), comme les adresses servies par Cloudflare.
+- `wrangler.jsonc` : configuration de publication Cloudflare (le bloc `previews` permet l'aperçu des PR). `.assetsignore` : fichiers du dépôt à ne pas publier.
