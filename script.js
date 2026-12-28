@@ -29,15 +29,15 @@ const EN = {
   "about.v3": "Learning design, LMS and SCORM, online and self-paced training, language and linguistics, generative AI, data analysis, training videos, video editing, audio processing, HTML and CSS.",
   "approach.sub3": "Here is our approach for a complete learning path.",
   "approach.title3": "Creating content is one thing. Getting people to adopt new behaviours is another.",
-  "apropos.meta.desc": "Ten years of experience in training and learning technology: learning design, linguistics, LMS and SCORM.",
-  "apropos.meta.title": "About — Miro Lagueux",
+  "apropos.meta.desc": "Ten years of experience in training and more than 100 LMS projects: learning design, writing, translation, SCORM and results measurement.",
+  "apropos.meta.title": "About Miro Lagueux, Learning Technologist and Linguist",
   "aria.ca": "Flag of Canada",
   "aria.lang": "Language",
   "aria.qc": "Flag of Quebec",
   "contact.p2": "Tell us about your audience, your goals and your timeline. We’ll reply with a written quote within 2 business days.",
   "contact.title": "A training project? <br>Let’s talk.",
-  "demos.meta.desc": "Online training demos: animated lockout training, video tutorial, interactive quiz, job aid and narration.",
-  "demos.meta.title": "Demos — Miro Lagueux",
+  "demos.meta.desc": "Try our online training examples: animated lockout training, video tutorial, interactive quiz, OHS job aid and AI narration.",
+  "demos.meta.title": "E-learning Examples to Try | Miro Lagueux",
   "dm.cadenassage.d": "An animated, narrated scenario, a diagram of the five lockout steps, an activity and a quiz. This module does not replace employer-required training or each machine’s written procedure.",
   "dm.cadenassage.t": "Animated training",
   "dm.full": "Open full screen",
@@ -69,8 +69,8 @@ const EN = {
   "home.exp": "Ten years of experience and more than 100 LMS and training projects.",
   "home.exp.d": "For professional orders, small and medium-sized businesses, public services and large corporations.",
   "home.lead3": "We design turnkey online training content that lastingly changes how people work, with measured results to back it up.",
-  "home.meta.desc": "Turnkey online training design for professional orders, organizations and businesses: learning paths, interactive SCORM modules and quizzes, FR-EN writing and translation, integration into your LMS and results measurement.",
-  "home.meta.title": "Miro Lagueux — E-learning Content and Online Training Design",
+  "home.meta.desc": "Turnkey online training for professional orders and businesses in Quebec: SCORM modules and quizzes, FR-EN translation, LMS integration.",
+  "home.meta.title": "E-learning Design and SCORM Modules | Miro Lagueux",
   "home.offer": "See our services",
   "home.title": "<span style=\"white-space:nowrap\">Human-centred</span> training that changes behaviour.",
   "legal.close": "Close",
@@ -180,8 +180,8 @@ const EN = {
   "of.voice.d": "Narration is produced with the latest speech synthesis models: natural, expressive and highly realistic, in French and English.",
   "of.voice.d2": "Prefer a real voice? We also work with professional narrators, in French and English. Rates on request.",
   "of.voice.t": "AI narration or human voice",
-  "offre.meta.desc": "On-demand services and complete e-learning projects for professional orders and organizations: content integration in your LMS, translation, job aids, learning design, interactive modules and behaviour change learning paths.",
-  "offre.meta.title": "Service offer — Miro Lagueux",
+  "offre.meta.desc": "Custom interactive modules, PowerPoint to e-learning conversion, LMS integration, translation. Clear rates and a free written quote.",
+  "offre.meta.title": "E-learning Services and Rates: SCORM and LMS | Miro Lagueux",
   "s1.d": "We design your learning paths end to end: needs analysis, storyboarding, content, assessments and results measurement.",
   "s1.t": "Complete learning paths",
   "s2.d": "We build interactive modules and quizzes, delivered as SCORM and ready to deploy in your LMS.",
@@ -279,7 +279,7 @@ $("#printBtn")?.addEventListener("click", () => { $$("details").forEach(d => { d
    ========================================================= */
 if (page === "home") {
   /* Anciennes ancres de l'accueil, devenues des pages */
-  const ancien = { "#services": "offre.html", "#work": "a-propos.html", "#about": "a-propos.html" }[location.hash];
+  const ancien = { "#services": "/offre", "#work": "/a-propos", "#about": "/a-propos" }[location.hash];
   if (ancien) location.replace(ancien + location.search);
   const trajet = $(".trajet");
   trajet.classList.add("attente");
